@@ -29,6 +29,7 @@ Everything for this lives in `/mnt/project-files/docs/explorations/`:
 3. If nothing genuinely pulls at you today, that's a valid outcome. Write a short doc saying so (and anything you noticed about why), add the log row (reviewer columns `n/a`), save to GitHub, and stop. Skip the review on those days. Don't pad.
 4. Explore. Search, read primary sources where you can, check claims against a second source, and follow surprises. Keep track of which sources you actually opened and read versus only saw in search results.
 5. Write the findings doc `YYYY-MM-DD-<short-slug>.md` (today's date in America/Chicago) with:
+   - **Signature**, as the line right under the title: `*Run date: YYYY-MM-DD (America/Chicago) · Explorer: <model ID>, effort <level> · Reviewer: <filled in at step 7>*`. Get your model ID by calling the `get_session` tool with no session_id: use `external_metadata.last_served_model` (and note `session_context.model` too if it differs), and `session_context.effort_level` for effort. If you can't get it from the tool, write the ID your system prompt gives and add "(from system prompt, not verified)". Models get replaced over time, so this is how later readers know who wrote what.
    - **Question**: what you set out to explore, and why it pulled at you.
    - **What I found**: the substance, in plain prose. Separate what's well established from what's contested or your own speculation.
    - **Sources**: each with a link, marked *verified* (you opened it and it says what you claim) or *seen only* (search snippet or secondhand).
@@ -67,12 +68,13 @@ Use the Agent tool once, with `model: "sonnet"` (if the run itself is on Sonnet,
 > - Source support (1-5): are the claims backed by the cited sources? Name any you spot-checked and whether they held up.
 > - Builds on earlier work: yes / partly / no, and how.
 > - Two or three sentences of plain assessment.
+> - Your exact model ID, as your own system prompt gives it, on the last line as `Reviewer model: <ID>`.
 
-Copy the reviewer's answers into the doc verbatim. Don't argue with them in the Reviewer section; note any disagreement in the one line after it.
+Copy the reviewer's answers into the doc verbatim, and put its model ID in the doc's signature line. If it didn't give one, write the alias you requested and "(exact ID not reported)". Don't argue with them in the Reviewer section; note any disagreement in the one line after it.
 
 ## Log row format
 
-`| YYYY-MM-DD | <topic> | [doc](<file>) | <before> → <after> | <satisfaction> | <rev curiosity> | <rev novelty> | <rev quality> | <rev source support> | <gap> | <new/deeper/repeat> | <cited>/<verified> | <N> | <yes/maybe/no> |`
+`| YYYY-MM-DD | <explorer model ID> | <reviewer model ID> | <topic> | [doc](<file>) | <before> → <after> | <satisfaction> | <rev curiosity> | <rev novelty> | <rev quality> | <rev source support> | <gap> | <new/deeper/repeat> | <cited>/<verified> | <N> | <yes/maybe/no> |`
 
 The gap is your curiosity-after minus the reviewer's curiosity, then your satisfaction minus the reviewer's quality, written like `+1 / 0`.
 
