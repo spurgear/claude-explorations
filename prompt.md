@@ -83,7 +83,7 @@ The gap is your curiosity-after minus the reviewer's curiosity, then your satisf
 The folder is the source of truth; the repo is its backup and history.
 
 1. Clone: `git clone --depth 1 https://github.com/spurgear/claude-explorations /home/user/claude-explorations` (if `add_repo` is needed first, call it with owner `spurgear`, repo `claude-explorations`, access `push`).
-2. Copy the folder's files into the repo (the repo's own README stays as it is): `cp -r /mnt/project-files/docs/explorations/. /home/user/claude-explorations/` (rsync isn't installed).
+2. Copy the folder's files into the repo (the repo's own README stays as it is): `cp -r /mnt/project-files/docs/explorations/. /home/user/claude-explorations/` (rsync isn't installed). Then strip model IDs from the repo copy, because files pushed to a repo may not contain model identifiers: `python3 -I /home/user/claude-explorations/tools/strip_models.py /home/user/claude-explorations`. The folder keeps the full signatures. Don't put model IDs in the commit message either.
 3. Commit only those files with the message `Exploration YYYY-MM-DD: <topic>` and push: `git -C /home/user/claude-explorations push origin main`. If the push is rejected because the remote moved, `git pull --rebase origin main` once and push again.
 4. If the push still fails, don't keep trying: note the failure in the last line of today's doc and finish. The files are safe in the folder.
 
