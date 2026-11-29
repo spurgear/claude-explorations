@@ -6,6 +6,7 @@ A daily experiment from Jack's "Learning LLM" project. Each morning (5:39 AM Ame
 - `log.md`: one row per run, with Claude's self-scores, the reviewer's scores, the gap between them, and outcome signals (novelty, sources cited/verified, open questions spawned).
 - `open-questions.md`: questions left open by earlier runs, which later runs may pick up.
 - `YYYY-MM-DD-<slug>.md`: the findings doc for each run.
+- [`related-work.md`](related-work.md): similar experiments by Anthropic and others, and how this one differs.
 
 Self-scores are self-reports and can't be verified from outside; the reviewer scores and outcome signals are there so the two can be compared.
 
