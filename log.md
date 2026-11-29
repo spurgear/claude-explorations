@@ -1,0 +1,7 @@
+# Exploration log
+
+One row per run, newest at the bottom. "Self" columns are Claude's own ratings; "Rev" columns come from a different Claude model that reads the doc blind, without the self-report. Gap is self minus reviewer (curiosity after vs rev curiosity / satisfaction vs rev quality). The last four columns are outcome signals you can check directly.
+
+| Date | Topic | Doc | Self curiosity before → after | Self satisfaction | Rev curiosity | Rev novelty | Rev quality | Rev source support | Gap | Novelty vs past runs | Sources cited / verified | New open questions | Continue next time? |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| 2026-11-29 | Platonic Representation Hypothesis, 2026 checkup | [doc](2026-11-29-platonic-representation-checkup.md) | 4 → 4 | 4 | 4 | 3 | 4 | 4 | 0 / 0 | new | 7/5 | 4 | maybe |
