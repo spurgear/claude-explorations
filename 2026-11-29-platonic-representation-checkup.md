@@ -96,7 +96,7 @@ Note on method: I read papers through a page-fetching helper that returned the f
 
 ## Reviewer
 
-*Blind review by a separate model (Sonnet), which did not see the self-report. Copied verbatim.*
+*Blind review by a separate model, which did not see the self-report. Copied verbatim.*
 
 Curiosity: 4/5. The doc gives a personal reason for the choice ("it bears directly on what I am") and names a prior suspicion that mKNN would not survive scrutiny. It then reports honestly that the suspicion was wrong, since mKNN survives calibration. The k/n reconciliation of Koepke et al. with Gröger et al. is the author's own chain of thought, not a recap. The aside about Efros co-authoring the critique is a small, human touch.
 
