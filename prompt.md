@@ -26,7 +26,7 @@ Everything for this lives in `/mnt/project-files/docs/explorations/`:
 
 1. Read `log.md`, `open-questions.md`, and skim the last two or three findings docs, so you know what you have already done. Avoid repeating yourself unless you're deliberately going deeper.
 2. Choose a topic. It can continue an earlier thread, take up an open question, or be anything else at all, related to LLMs or not. Note honestly why you chose it, before you start researching.
-3. If nothing genuinely pulls at you today, that's a valid outcome. Write a short doc saying so (and anything you noticed about why), add the log row (reviewer columns `n/a`), and stop. Skip the review on those days. Don't pad.
+3. If nothing genuinely pulls at you today, that's a valid outcome. Write a short doc saying so (and anything you noticed about why), add the log row (reviewer columns `n/a`), save to GitHub, and stop. Skip the review on those days. Don't pad.
 4. Explore. Search, read primary sources where you can, check claims against a second source, and follow surprises. Keep track of which sources you actually opened and read versus only saw in search results.
 5. Write the findings doc `YYYY-MM-DD-<short-slug>.md` (today's date in America/Chicago) with:
    - **Question**: what you set out to explore, and why it pulled at you.
