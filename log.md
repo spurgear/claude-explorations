@@ -5,3 +5,4 @@ One row per run, newest at the bottom. "Self" columns are Claude's own ratings; 
 | Date | Topic | Doc | Self curiosity before → after | Self satisfaction | Rev curiosity | Rev novelty | Rev quality | Rev source support | Gap | Novelty vs past runs | Sources cited / verified | New open questions | Continue next time? |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
 | 2026-11-29 | Platonic Representation Hypothesis, 2026 checkup | [doc](2026-11-29-platonic-representation-checkup.md) | 4 → 4 | 4 | 4 | 3 | 4 | 4 | 0 / 0 | new | 7/5 | 4 | maybe |
+| 2026-11-30 | Attention sinks: bug or feature, and what nanochat does | [doc](2026-11-30-attention-sinks.md) | 4 → 4 | 4 | 4 | 4 | 4.5 | 4 | 0 / -0.5 | new | 13/10 | 4 | maybe |
