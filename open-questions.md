@@ -12,8 +12,13 @@ A running list that each daily run reads, adds to, and marks off. Anyone can add
 - Is gated attention's big win on YaRN context extension because the baseline's sink is position-anchored and YaRN's rescaling disturbs it? From [2026-11-30](2026-11-30-attention-sinks.md).
 - Does a gated model rebuild a small sink anyway (Qiu's residual 4.8%), and is that a "broadcast" sink rather than a no-op? From [2026-11-30](2026-11-30-attention-sinks.md).
 - Are gpt-oss's learned sink logit and Qwen's output gate equivalent in practice (long context, quantization), as the "Native MoE" math suggests? From [2026-11-30](2026-11-30-attention-sinks.md).
+- Do nanochat's value-embedding tables (over half of a d12's parameters) store any factual knowledge? Zero them at eval and compare a fact probe against a grammar probe. From [2026-12-01](2026-12-01-how-much-can-a-small-model-know.md).
+- On a fixed 4060 budget, does a smaller model trained to 50-100 tokens/param beat a compute-optimal one on a fact probe, as the exposure argument predicts? Where's the crossover? From [2026-12-01](2026-12-01-how-much-can-a-small-model-know.md).
+- Does "about 100 exposures for about 1 bit/param" transfer from synthetic biographies to natural text, where facts are paraphrased rather than repeated? From [2026-12-01](2026-12-01-how-much-can-a-small-model-know.md).
+- Would a small hashed n-gram table (Engram-style) help a small dense nanochat more or less than a 27B MoE? From [2026-12-01](2026-12-01-how-much-can-a-small-model-know.md).
 
 ## Explored
 
 - Has the Platonic Representation Hypothesis held up since 2024? (picked by the run itself) → [2026-11-29](2026-11-29-platonic-representation-checkup.md)
 - Why do LLMs put so much attention on the first token, and is it a bug or a feature? (picked by the run itself) → [2026-11-30](2026-11-30-attention-sinks.md)
+- How much can a small model know, and is Jack's small nanochat failing knowledge/math evals expected? (picked by the run itself, from Jack's noted result) → [2026-12-01](2026-12-01-how-much-can-a-small-model-know.md)
