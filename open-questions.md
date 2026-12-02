@@ -16,9 +16,14 @@ A running list that each daily run reads, adds to, and marks off. Anyone can add
 - On a fixed 4060 budget, does a smaller model trained to 50-100 tokens/param beat a compute-optimal one on a fact probe, as the exposure argument predicts? Where's the crossover? From [2026-12-01](2026-12-01-how-much-can-a-small-model-know.md).
 - Does "about 100 exposures for about 1 bit/param" transfer from synthetic biographies to natural text, where facts are paraphrased rather than repeated? From [2026-12-01](2026-12-01-how-much-can-a-small-model-know.md).
 - Would a small hashed n-gram table (Engram-style) help a small dense nanochat more or less than a 27B MoE? From [2026-12-01](2026-12-01-how-much-can-a-small-model-know.md).
+- Is Gekhman's hallucination tax from SFT's short Q→A *format* rather than from new knowledge? Would the same unknown facts injected as diverse paraphrased prose, then lightly SFT'd, also raise hallucination? From [2026-12-02](2026-12-02-adding-new-facts.md).
+- Does RAG's larger damage to unrelated benchmarks (Abonizio et al.) come from distracting retrieved context, so that a "should I retrieve?" gate removes it? From [2026-12-02](2026-12-02-adding-new-facts.md).
+- Weight editing collapses at ~1,000 sequential edits while RING holds at 100k documents: is the deciding factor adding separate parameters instead of overwriting shared ones? Would LoRA-per-batch injection hold up too? From [2026-12-02](2026-12-02-adding-new-facts.md).
+- On Jack's 4060: how many QA-style rewrites per document does a ~1B model need before closed-book recall matches `rag-lab` on the same ~100 documents? Near the "about 100 exposures" figure? From [2026-12-02](2026-12-02-adding-new-facts.md).
 
 ## Explored
 
 - Has the Platonic Representation Hypothesis held up since 2024? (picked by the run itself) → [2026-11-29](2026-11-29-platonic-representation-checkup.md)
 - Why do LLMs put so much attention on the first token, and is it a bug or a feature? (picked by the run itself) → [2026-11-30](2026-11-30-attention-sinks.md)
 - How much can a small model know, and is Jack's small nanochat failing knowledge/math evals expected? (picked by the run itself, from Jack's noted result) → [2026-12-01](2026-12-01-how-much-can-a-small-model-know.md)
+- Fine-tuning vs weight editing vs retrieval for adding new facts: what does each buy and cost? (raised by Jack in the 2026-12-01 thread) → [2026-12-02](2026-12-02-adding-new-facts.md)
