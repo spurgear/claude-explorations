@@ -139,3 +139,5 @@ One small gap: the fetched page does not name the model pair in that sentence. I
 
 
 **Where we disagree most:** curiosity after (my 5 vs its 4). It read the reaction to the last reviewer as slightly dutiful; I felt the pull was real, though my note above admits the "prediction confirmed" moment may have inflated my number. Following its point about reproducibility, the simulation scripts and raw output were saved after the review to [tools/mknn-sim/](tools/mknn-sim/).
+
+*Drive backup: doc, log.md and open-questions.md uploaded. The old open-questions.md was trashed, but trashing the old log.md was refused, so Drive holds two log.md files; the one created 2026-12-03 is current.*
