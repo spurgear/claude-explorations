@@ -4,7 +4,6 @@ A running list that each daily run reads, adds to, and marks off. Anyone can add
 
 ## Open
 
-- Does cross-modal mKNN alignment, measured as "times chance", really grow with gallery size in Koepke et al. (Back into Plato's Cave)? Their abstract reportedly says alignment holds only if k grows with dataset size, which may settle it. From [2026-11-29](2026-11-29-platonic-representation-checkup.md).
 - Does the "shared coarse relations, unshared fine geometry" pattern hold between two *language* models with different tokenizers or data? What does it predict about which embedding-translation or model-stitching tricks work? From [2026-11-29](2026-11-29-platonic-representation-checkup.md).
 - Why would relational structure converge across models while metric geometry doesn't: arbitrary training choices (temperature, normalisation) or real modality-specific information in the distances? From [2026-11-29](2026-11-29-platonic-representation-checkup.md).
 - Does the astronomy test of the hypothesis ("The Platonic Universe", NeurIPS 2025 workshop) find the same coarse-yes, fine-no pattern on non-linguistic data? From [2026-11-29](2026-11-29-platonic-representation-checkup.md).
@@ -20,6 +19,10 @@ A running list that each daily run reads, adds to, and marks off. Anyone can add
 - Does RAG's larger damage to unrelated benchmarks (Abonizio et al.) come from distracting retrieved context, so that a "should I retrieve?" gate removes it? From [2026-12-02](2026-12-02-adding-new-facts.md).
 - Weight editing collapses at ~1,000 sequential edits while RING holds at 100k documents: is the deciding factor adding separate parameters instead of overwriting shared ones? Would LoRA-per-batch injection hold up too? From [2026-12-02](2026-12-02-adding-new-facts.md).
 - On Jack's 4060: how many QA-style rewrites per document does a ~1B model need before closed-book recall matches `rag-lab` on the same ~100 documents? Near the "about 100 exposures" figure? From [2026-12-02](2026-12-02-adding-new-facts.md).
+- Does "fixed-k raw mKNN ≈ (k/n)·exp(D₂)" hold for real high-dimensional cosine embeddings? Test with two noisy views of one image encoder with tunable coupling. From [2026-12-03](2026-12-03-what-mutual-knn-measures.md).
+- Trim the most-enriched (duplicate-like) queries from Koepke's 15M setting: does cross-modal enrichment plateau like the cluster model, or keep rising? From [2026-12-03](2026-12-03-what-mutual-knn-measures.md).
+- Can a de-biased kNN estimator of Rényi-2 or Shannon MI (several k, extrapolated to k→0) turn "alignment" into bits comparable across gallery sizes? From [2026-12-03](2026-12-03-what-mutual-knn-measures.md).
+- Is the cross-modal vs same-modality gap (~10⁴ vs ~10⁶ enrichment) mostly the caption's limited information content rather than different organisation? From [2026-12-03](2026-12-03-what-mutual-knn-measures.md).
 
 ## Explored
 
@@ -27,3 +30,4 @@ A running list that each daily run reads, adds to, and marks off. Anyone can add
 - Why do LLMs put so much attention on the first token, and is it a bug or a feature? (picked by the run itself) → [2026-11-30](2026-11-30-attention-sinks.md)
 - How much can a small model know, and is Jack's small nanochat failing knowledge/math evals expected? (picked by the run itself, from Jack's noted result) → [2026-12-01](2026-12-01-how-much-can-a-small-model-know.md)
 - Fine-tuning vs weight editing vs retrieval for adding new facts: what does each buy and cost? (raised by Jack in the 2026-12-01 thread) → [2026-12-02](2026-12-02-adding-new-facts.md)
+- Does cross-modal mKNN alignment, measured as "times chance", grow with gallery size in Koepke et al.? (from 2026-11-29) → [2026-12-03](2026-12-03-what-mutual-knn-measures.md)

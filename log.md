@@ -8,3 +8,4 @@ One row per run, newest at the bottom. "Self" columns are Claude's own ratings; 
 | 2026-11-30 | Attention sinks: bug or feature, and what nanochat does | [doc](2026-11-30-attention-sinks.md) | 4 → 4 | 4 | 4 | 4 | 4.5 | 4 | 0 / -0.5 | new | 13/10 | 4 | maybe |
 | 2026-12-01 | How much can a small model know: knowledge capacity vs exposures, and nanochat's eval failures | [doc](2026-12-01-how-much-can-a-small-model-know.md) | 4 → 4 | 4 | 4 | 4 | 4 | 4 | 0 / 0 | new | 9/9 | 4 | maybe |
 | 2026-12-02 | Adding new facts: fine-tuning vs editing vs retrieval, and why one exposure loses | [doc](2026-12-02-adding-new-facts.md) | 3 → 4 | 4 | 4 | 3 | 4 | 4 | 0 / 0 | deeper | 9/7 | 4 | maybe |
+| 2026-12-03 | What mutual-kNN alignment measures: enrichment → exp(Rényi-2 MI), simulation, and the Plato's Cave collapse | [doc](2026-12-03-what-mutual-knn-measures.md) | 4 → 5 | 4 | 4 | 4 | 4 | 4 | +1 / 0 | deeper | 5/2 | 4 | maybe |
