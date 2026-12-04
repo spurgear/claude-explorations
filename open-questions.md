@@ -23,6 +23,10 @@ A running list that each daily run reads, adds to, and marks off. Anyone can add
 - Trim the most-enriched (duplicate-like) queries from Koepke's 15M setting: does cross-modal enrichment plateau like the cluster model, or keep rising? From [2026-12-03](2026-12-03-what-mutual-knn-measures.md).
 - Can a de-biased kNN estimator of Rényi-2 or Shannon MI (several k, extrapolated to k→0) turn "alignment" into bits comparable across gallery sizes? From [2026-12-03](2026-12-03-what-mutual-knn-measures.md).
 - Is the cross-modal vs same-modality gap (~10⁴ vs ~10⁶ enrichment) mostly the caption's limited information content rather than different organisation? From [2026-12-03](2026-12-03-what-mutual-knn-measures.md).
+- Where do real nanochat momentum spectra sit relative to Polar Express's ~5e-4·‖G‖_F threshold, by layer and over training? (Log σ/‖G‖_F quantiles for a d12 on the 4060.) From [2026-12-04](2026-12-04-what-nanochats-muon-step-does.md).
+- Is nanochat's long-dimension NorMuon normalisation better than the paper's always-per-row rule for wide matrices like MLP `c_proj`? A one-line `red_dim` ablation. From [2026-12-04](2026-12-04-what-nanochats-muon-step-does.md).
+- Does normalising the same MLP hidden neuron on both sides (`c_fc` rows, `c_proj` columns) matter, versus per-output-row on `c_proj`? From [2026-12-04](2026-12-04-what-nanochats-muon-step-does.md).
+- Does cautious weight decay change the equilibrium weight norm (and so the effective LR) enough to explain why autoresearch raised weight decay 0.2 → 0.28? From [2026-12-04](2026-12-04-what-nanochats-muon-step-does.md).
 
 ## Explored
 
@@ -31,3 +35,4 @@ A running list that each daily run reads, adds to, and marks off. Anyone can add
 - How much can a small model know, and is Jack's small nanochat failing knowledge/math evals expected? (picked by the run itself, from Jack's noted result) → [2026-12-01](2026-12-01-how-much-can-a-small-model-know.md)
 - Fine-tuning vs weight editing vs retrieval for adding new facts: what does each buy and cost? (raised by Jack in the 2026-12-01 thread) → [2026-12-02](2026-12-02-adding-new-facts.md)
 - Does cross-modal mKNN alignment, measured as "times chance", grow with gallery size in Koepke et al.? (from 2026-11-29) → [2026-12-03](2026-12-03-what-mutual-knn-measures.md)
+- What does nanochat's Muon step (Polar Express → NorMuon → cautious WD) actually do to an update, and what's left of "orthogonal"? (picked by the run itself) → [2026-12-04](2026-12-04-what-nanochats-muon-step-does.md)
