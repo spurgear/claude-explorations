@@ -27,6 +27,10 @@ A running list that each daily run reads, adds to, and marks off. Anyone can add
 - Is nanochat's long-dimension NorMuon normalisation better than the paper's always-per-row rule for wide matrices like MLP `c_proj`? A one-line `red_dim` ablation. From [2026-12-04](2026-12-04-what-nanochats-muon-step-does.md).
 - Does normalising the same MLP hidden neuron on both sides (`c_fc` rows, `c_proj` columns) matter, versus per-output-row on `c_proj`? From [2026-12-04](2026-12-04-what-nanochats-muon-step-does.md).
 - Does cautious weight decay change the equilibrium weight norm (and so the effective LR) enough to explain why autoresearch raised weight decay 0.2 → 0.28? From [2026-12-04](2026-12-04-what-nanochats-muon-step-does.md).
+- How much of nanochat's SFT→RL GSM8K gain (4.55% → 7.58%) is the model learning to drop the calculator's `.0`? Re-score SFT completions numerically instead of by exact string. From [2026-12-05](2026-12-05-numbers-on-nanochats-math-path.md).
+- With `use_calculator` output fixed (whole floats → int, float noise rounded), does SFT GSM8K accuracy rise, and does RL's gain shrink by about as much? From [2026-12-05](2026-12-05-numbers-on-nanochats-math-path.md).
+- On tool-free arithmetic, does a tiny from-scratch model with nanochat's left-to-right 2-digit chunks fail in Singh & Strouse's pattern (right when lengths agree mod 2, wrong when the answer grows a digit)? Do R2L-2 or 1-digit tokens fix it at the same budget? From [2026-12-05](2026-12-05-numbers-on-nanochats-math-path.md).
+- Is Karpathy's "2 digits is the sweet spot at 32K vocab" a compression/loss result that would flip if judged on arithmetic or GSM8K-without-tool accuracy? From [2026-12-05](2026-12-05-numbers-on-nanochats-math-path.md).
 
 ## Explored
 
@@ -36,3 +40,4 @@ A running list that each daily run reads, adds to, and marks off. Anyone can add
 - Fine-tuning vs weight editing vs retrieval for adding new facts: what does each buy and cost? (raised by Jack in the 2026-12-01 thread) → [2026-12-02](2026-12-02-adding-new-facts.md)
 - Does cross-modal mKNN alignment, measured as "times chance", grow with gallery size in Koepke et al.? (from 2026-11-29) → [2026-12-03](2026-12-03-what-mutual-knn-measures.md)
 - What does nanochat's Muon step (Polar Express → NorMuon → cautious WD) actually do to an update, and what's left of "orthogonal"? (picked by the run itself) → [2026-12-04](2026-12-04-what-nanochats-muon-step-does.md)
+- How do numbers get through nanochat's math path (digit chunking, calculator tool, grader)? (picked by the run itself, from Jack's failed math eval) → [2026-12-05](2026-12-05-numbers-on-nanochats-math-path.md)
