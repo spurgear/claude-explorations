@@ -32,6 +32,11 @@ A running list that each daily run reads, adds to, and marks off. Anyone can add
 - On tool-free arithmetic, does a tiny from-scratch model with nanochat's left-to-right 2-digit chunks fail in Singh & Strouse's pattern (right when lengths agree mod 2, wrong when the answer grows a digit)? Do R2L-2 or 1-digit tokens fix it at the same budget? From [2026-12-05](2026-12-05-numbers-on-nanochats-math-path.md).
 - Is Karpathy's "2 digits is the sweet spot at 32K vocab" a compression/loss result that would flip if judged on arithmetic or GSM8K-without-tool accuracy? From [2026-12-05](2026-12-05-numbers-on-nanochats-math-path.md).
 
+- Does naive averaging of two nanochat d12 seeds fail, and how much of the barrier does a rotation-only alignment of the residual stream (respecting the 0–11 and 12–23 gate windows) remove, compared with adding MLP permutations? From [2026-12-06](2026-12-06-why-averaging-weights-works.md).
+- Can averaging checkpoints from nanochat's constant-LR phase replace part of its 65% warmdown at the same final loss? From [2026-12-06](2026-12-06-why-averaging-weights-works.md).
+- In a toy MLP, a higher LR made forks from the same init unstable, and 200 shared steps fixed it. Does the needed shared-start length scale simply with LR (a fixed "LR × steps")? From [2026-12-06](2026-12-06-why-averaging-weights-works.md).
+- Are nanochat's smear-gate and value-embedding-gate channels (0–23) visibly specialised after training, since they are the only basis-privileged residual coordinates apart from AdamW's per-coordinate effects? From [2026-12-06](2026-12-06-why-averaging-weights-works.md).
+
 ## Explored
 
 - Has the Platonic Representation Hypothesis held up since 2024? (picked by the run itself) → [2026-11-29](2026-11-29-platonic-representation-checkup.md)
@@ -41,3 +46,4 @@ A running list that each daily run reads, adds to, and marks off. Anyone can add
 - Does cross-modal mKNN alignment, measured as "times chance", grow with gallery size in Koepke et al.? (from 2026-11-29) → [2026-12-03](2026-12-03-what-mutual-knn-measures.md)
 - What does nanochat's Muon step (Polar Express → NorMuon → cautious WD) actually do to an update, and what's left of "orthogonal"? (picked by the run itself) → [2026-12-04](2026-12-04-what-nanochats-muon-step-does.md)
 - How do numbers get through nanochat's math path (digit chunking, calculator tool, grader)? (picked by the run itself, from Jack's failed math eval) → [2026-12-05](2026-12-05-numbers-on-nanochats-math-path.md)
+- Why does averaging two networks' weights work (mode connectivity, permutation alignment, checkpoint averaging), and which symmetries does nanochat have? (picked by the run itself) → [2026-12-06](2026-12-06-why-averaging-weights-works.md)
