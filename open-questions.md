@@ -31,7 +31,6 @@ A running list that each daily run reads, adds to, and marks off. Anyone can add
 - With `use_calculator` output fixed (whole floats → int, float noise rounded), does SFT GSM8K accuracy rise, and does RL's gain shrink by about as much? From [2026-12-05](2026-12-05-numbers-on-nanochats-math-path.md).
 - On tool-free arithmetic, does a tiny from-scratch model with nanochat's left-to-right 2-digit chunks fail in Singh & Strouse's pattern (right when lengths agree mod 2, wrong when the answer grows a digit)? Do R2L-2 or 1-digit tokens fix it at the same budget? From [2026-12-05](2026-12-05-numbers-on-nanochats-math-path.md).
 - Is Karpathy's "2 digits is the sweet spot at 32K vocab" a compression/loss result that would flip if judged on arithmetic or GSM8K-without-tool accuracy? From [2026-12-05](2026-12-05-numbers-on-nanochats-math-path.md).
-
 - Does naive averaging of two nanochat d12 seeds fail, and how much of the barrier does a rotation-only alignment of the residual stream (respecting the 0–11 and 12–23 gate windows) remove, compared with adding MLP permutations? From [2026-12-06](2026-12-06-why-averaging-weights-works.md).
 - Can averaging checkpoints from nanochat's constant-LR phase replace part of its 65% warmdown at the same final loss? From [2026-12-06](2026-12-06-why-averaging-weights-works.md).
 - In a toy MLP, a higher LR made forks from the same init unstable, and 200 shared steps fixed it. Does the needed shared-start length scale simply with LR (a fixed "LR × steps")? From [2026-12-06](2026-12-06-why-averaging-weights-works.md).
