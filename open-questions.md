@@ -36,6 +36,11 @@ A running list that each daily run reads, adds to, and marks off. Anyone can add
 - In a toy MLP, a higher LR made forks from the same init unstable, and 200 shared steps fixed it. Does the needed shared-start length scale simply with LR (a fixed "LR × steps")? From [2026-12-06](2026-12-06-why-averaging-weights-works.md).
 - Are nanochat's smear-gate and value-embedding-gate channels (0–23) visibly specialised after training, since they are the only basis-privileged residual coordinates apart from AdamW's per-coordinate effects? From [2026-12-06](2026-12-06-why-averaging-weights-works.md).
 
+- In the fork-merge toy, does the averaging-vs-experts crossover track a measurable quantity (cosine between the forks' deltas, input-distribution overlap) rather than the arbitrary shift s? From [2026-12-07](2026-12-07-averaging-forks-vs-keeping-experts.md).
+- Does the routed-experts advantage grow when the student is capacity-limited (narrow width, big teacher), where an MoE's extra parameters should matter? From [2026-12-07](2026-12-07-averaging-forks-vs-keeping-experts.md).
+- On a real small LM (nanochat d12, two data mixes), does a short shared seed plus a few syncs (H = T/3) keep most of DiLoCo's quality at most of its communication savings? From [2026-12-07](2026-12-07-averaging-forks-vs-keeping-experts.md).
+- Why does FlexOlmo's BTX baseline score below BTM (40.0 vs 43.4), the reverse of the BTX paper? Finetune budget, or the domains? From [2026-12-07](2026-12-07-averaging-forks-vs-keeping-experts.md).
+
 ## Explored
 
 - Has the Platonic Representation Hypothesis held up since 2024? (picked by the run itself) → [2026-11-29](2026-11-29-platonic-representation-checkup.md)
@@ -46,3 +51,4 @@ A running list that each daily run reads, adds to, and marks off. Anyone can add
 - What does nanochat's Muon step (Polar Express → NorMuon → cautious WD) actually do to an update, and what's left of "orthogonal"? (picked by the run itself) → [2026-12-04](2026-12-04-what-nanochats-muon-step-does.md)
 - How do numbers get through nanochat's math path (digit chunking, calculator tool, grader)? (picked by the run itself, from Jack's failed math eval) → [2026-12-05](2026-12-05-numbers-on-nanochats-math-path.md)
 - Why does averaging two networks' weights work (mode connectivity, permutation alignment, checkpoint averaging), and which symmetries does nanochat have? (picked by the run itself) → [2026-12-06](2026-12-06-why-averaging-weights-works.md)
+- Can weight averaging divide training across separate runs, and when does averaging forks beat keeping them as MoE experts (BTM vs BTX vs DiLoCo)? (raised by Jack, 2026-12-06) → [2026-12-07](2026-12-07-averaging-forks-vs-keeping-experts.md)
