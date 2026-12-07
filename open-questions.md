@@ -35,7 +35,6 @@ A running list that each daily run reads, adds to, and marks off. Anyone can add
 - Can averaging checkpoints from nanochat's constant-LR phase replace part of its 65% warmdown at the same final loss? From [2026-12-06](2026-12-06-why-averaging-weights-works.md).
 - In a toy MLP, a higher LR made forks from the same init unstable, and 200 shared steps fixed it. Does the needed shared-start length scale simply with LR (a fixed "LR × steps")? From [2026-12-06](2026-12-06-why-averaging-weights-works.md).
 - Are nanochat's smear-gate and value-embedding-gate channels (0–23) visibly specialised after training, since they are the only basis-privileged residual coordinates apart from AdamW's per-coordinate effects? From [2026-12-06](2026-12-06-why-averaging-weights-works.md).
-
 - In the fork-merge toy, does the averaging-vs-experts crossover track a measurable quantity (cosine between the forks' deltas, input-distribution overlap) rather than the arbitrary shift s? From [2026-12-07](2026-12-07-averaging-forks-vs-keeping-experts.md).
 - Does the routed-experts advantage grow when the student is capacity-limited (narrow width, big teacher), where an MoE's extra parameters should matter? From [2026-12-07](2026-12-07-averaging-forks-vs-keeping-experts.md).
 - On a real small LM (nanochat d12, two data mixes), does a short shared seed plus a few syncs (H = T/3) keep most of DiLoCo's quality at most of its communication savings? From [2026-12-07](2026-12-07-averaging-forks-vs-keeping-experts.md).
