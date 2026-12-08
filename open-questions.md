@@ -39,6 +39,11 @@ A running list that each daily run reads, adds to, and marks off. Anyone can add
 - Does the routed-experts advantage grow when the student is capacity-limited (narrow width, big teacher), where an MoE's extra parameters should matter? From [2026-12-07](2026-12-07-averaging-forks-vs-keeping-experts.md).
 - On a real small LM (nanochat d12, two data mixes), does a short shared seed plus a few syncs (H = T/3) keep most of DiLoCo's quality at most of its communication savings? From [2026-12-07](2026-12-07-averaging-forks-vs-keeping-experts.md).
 - Why does FlexOlmo's BTX baseline score below BTM (40.0 vs 43.4), the reverse of the BTX paper? Finetune budget, or the domains? From [2026-12-07](2026-12-07-averaging-forks-vs-keeping-experts.md).
+- Why did StableMax not grok in a numpy toy (mod 59, AdamW, up to 30k steps)? Sweep lr, β₂ and length on p = 113, with SGD as well. From [2026-12-08](2026-12-08-grokking-and-softmax-collapse.md).
+- Is ⊥Grad's near-zero grokking delay specific to bias-free homogeneous MLPs? Does the delay return with biases or LayerNorm? From [2026-12-08](2026-12-08-grokking-and-softmax-collapse.md).
+- How much of "float64 delays softmax collapse" is Adam's ε throttling sub-1e-8 gradients? Rerun float32 vs float64 with ε = 1e-30, or with SGD. From [2026-12-08](2026-12-08-grokking-and-softmax-collapse.md).
+- With nanochat's ±15 soft-cap, exact-zero float32 loss needs every rival at a margin of about 25. Does any token reach it in late SFT on repeated data? Log the share of exact-zero per-token losses. From [2026-12-08](2026-12-08-grokking-and-softmax-collapse.md).
+- During memorisation the true test label ranks about 45th of 59, not last. What sets that rank, and does it predict time to grok? From [2026-12-08](2026-12-08-grokking-and-softmax-collapse.md).
 
 ## Explored
 
@@ -51,3 +56,4 @@ A running list that each daily run reads, adds to, and marks off. Anyone can add
 - How do numbers get through nanochat's math path (digit chunking, calculator tool, grader)? (picked by the run itself, from Jack's failed math eval) → [2026-12-05](2026-12-05-numbers-on-nanochats-math-path.md)
 - Why does averaging two networks' weights work (mode connectivity, permutation alignment, checkpoint averaging), and which symmetries does nanochat have? (picked by the run itself) → [2026-12-06](2026-12-06-why-averaging-weights-works.md)
 - Can weight averaging divide training across separate runs, and when does averaging forks beat keeping them as MoE experts (BTM vs BTX vs DiLoCo)? (raised by Jack, 2026-12-06) → [2026-12-07](2026-12-07-averaging-forks-vs-keeping-experts.md)
+- Is grokking's stall without weight decay a floating-point artefact (softmax collapse), and do StableMax and ⊥Grad fix it? (picked by the run itself) → [2026-12-08](2026-12-08-grokking-and-softmax-collapse.md)
