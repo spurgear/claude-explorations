@@ -1,0 +1,54 @@
+{"variant": "S", "pe": "nope", "obj": "mdm", "layers": 1, "seed": 0, "final_loss": 3.7638742923736572, "fwd_A->B": 1.0, "rev_B->A": 1.0, "infill_[M]pB->A": 1.0}
+{"variant": "S", "pe": "nope", "obj": "mdm", "layers": 1, "seed": 1, "final_loss": 3.6997230052948, "fwd_A->B": 1.0, "rev_B->A": 1.0, "infill_[M]pB->A": 1.0}
+{"variant": "S", "pe": "abs", "obj": "mdm", "layers": 1, "seed": 0, "final_loss": 2.930387020111084, "fwd_A->B": 1.0, "rev_B->A": 0.78, "infill_[M]pB->A": 1.0}
+{"variant": "S", "pe": "abs", "obj": "mdm", "layers": 1, "seed": 1, "final_loss": 2.889852285385132, "fwd_A->B": 1.0, "rev_B->A": 0.85, "infill_[M]pB->A": 1.0}
+{"variant": "S", "pe": "rope", "obj": "mdm", "layers": 1, "seed": 0, "final_loss": 3.5695226192474365, "fwd_A->B": 1.0, "rev_B->A": 0.98, "infill_[M]pB->A": 1.0}
+{"variant": "S", "pe": "rope", "obj": "mdm", "layers": 1, "seed": 1, "final_loss": 3.4463961124420166, "fwd_A->B": 1.0, "rev_B->A": 0.78, "infill_[M]pB->A": 1.0}
+{"variant": "S", "pe": "alibi", "obj": "mdm", "layers": 1, "seed": 0, "final_loss": 3.7660396099090576, "fwd_A->B": 1.0, "rev_B->A": 1.0, "infill_[M]pB->A": 1.0}
+{"variant": "S", "pe": "alibi", "obj": "mdm", "layers": 1, "seed": 1, "final_loss": 3.531580686569214, "fwd_A->B": 1.0, "rev_B->A": 1.0, "infill_[M]pB->A": 1.0}
+{"variant": "S", "pe": "abs", "obj": "ar", "layers": 1, "seed": 0, "final_loss": 2.235869033029303e-06, "fwd_A->B": 1.0, "rev_B->A": 0.0}
+{"variant": "S", "pe": "abs", "obj": "ar", "layers": 1, "seed": 1, "final_loss": 9.741160465637222e-05, "fwd_A->B": 1.0, "rev_B->A": 0.0}
+{"variant": "S", "pe": "rope", "obj": "ar", "layers": 1, "seed": 0, "final_loss": 1.3775725165032782e-05, "fwd_A->B": 1.0, "rev_B->A": 0.0}
+{"variant": "S", "pe": "rope", "obj": "ar", "layers": 1, "seed": 1, "final_loss": 1.1521227861521766e-05, "fwd_A->B": 1.0, "rev_B->A": 0.0}
+{"variant": "S", "pe": "nope", "obj": "mdm", "layers": 2, "seed": 0, "final_loss": 3.7704739570617676, "fwd_A->B": 1.0, "rev_B->A": 1.0, "infill_[M]pB->A": 1.0}
+{"variant": "S", "pe": "nope", "obj": "mdm", "layers": 2, "seed": 1, "final_loss": 3.702270269393921, "fwd_A->B": 1.0, "rev_B->A": 1.0, "infill_[M]pB->A": 1.0}
+{"variant": "S", "pe": "abs", "obj": "mdm", "layers": 2, "seed": 0, "final_loss": 2.9320008754730225, "fwd_A->B": 1.0, "rev_B->A": 0.4, "infill_[M]pB->A": 1.0}
+{"variant": "S", "pe": "abs", "obj": "mdm", "layers": 2, "seed": 1, "final_loss": 2.894890308380127, "fwd_A->B": 1.0, "rev_B->A": 0.79, "infill_[M]pB->A": 1.0}
+{"variant": "S", "pe": "rope", "obj": "mdm", "layers": 2, "seed": 0, "final_loss": 3.5704472064971924, "fwd_A->B": 1.0, "rev_B->A": 1.0, "infill_[M]pB->A": 1.0}
+{"variant": "S", "pe": "rope", "obj": "mdm", "layers": 2, "seed": 1, "final_loss": 3.448349714279175, "fwd_A->B": 1.0, "rev_B->A": 0.99, "infill_[M]pB->A": 1.0}
+{"variant": "S", "pe": "alibi", "obj": "mdm", "layers": 2, "seed": 0, "final_loss": 3.635749578475952, "fwd_A->B": 1.0, "rev_B->A": 1.0, "infill_[M]pB->A": 1.0}
+{"variant": "S", "pe": "alibi", "obj": "mdm", "layers": 2, "seed": 1, "final_loss": 3.535210132598877, "fwd_A->B": 1.0, "rev_B->A": 1.0, "infill_[M]pB->A": 1.0}
+{"variant": "S", "pe": "abs", "obj": "ar", "layers": 2, "seed": 0, "final_loss": 0.00012025575415464118, "fwd_A->B": 1.0, "rev_B->A": 0.0}
+{"variant": "S", "pe": "abs", "obj": "ar", "layers": 2, "seed": 1, "final_loss": 0.0003069461672566831, "fwd_A->B": 1.0, "rev_B->A": 0.0}
+{"variant": "S", "pe": "rope", "obj": "ar", "layers": 2, "seed": 0, "final_loss": 3.3895015803864226e-05, "fwd_A->B": 1.0, "rev_B->A": 0.0}
+{"variant": "S", "pe": "rope", "obj": "ar", "layers": 2, "seed": 1, "final_loss": 2.100128767779097e-06, "fwd_A->B": 1.0, "rev_B->A": 0.0}
+{"variant": "P", "pe": "nope", "obj": "mdm", "layers": 1, "seed": 0, "final_loss": 3.9690520763397217, "fwd_A->B": 1.0, "sup_rev_B->A": 1.0, "rev_B->A": 1.0, "overrev_Bp->A": 1.0, "infill_[M]pB->A": 1.0}
+{"variant": "P", "pe": "nope", "obj": "mdm", "layers": 1, "seed": 1, "final_loss": 3.889852285385132, "fwd_A->B": 1.0, "sup_rev_B->A": 1.0, "rev_B->A": 1.0, "overrev_Bp->A": 1.0, "infill_[M]pB->A": 1.0}
+{"variant": "P", "pe": "abs", "obj": "mdm", "layers": 1, "seed": 0, "final_loss": 3.290841817855835, "fwd_A->B": 1.0, "sup_rev_B->A": 1.0, "rev_B->A": 1.0, "overrev_Bp->A": 1.0, "infill_[M]pB->A": 1.0}
+{"variant": "P", "pe": "abs", "obj": "mdm", "layers": 1, "seed": 1, "final_loss": 3.206230878829956, "fwd_A->B": 1.0, "sup_rev_B->A": 1.0, "rev_B->A": 1.0, "overrev_Bp->A": 1.0, "infill_[M]pB->A": 1.0}
+{"variant": "P", "pe": "rope", "obj": "mdm", "layers": 1, "seed": 0, "final_loss": 3.691286325454712, "fwd_A->B": 1.0, "sup_rev_B->A": 1.0, "rev_B->A": 0.97, "overrev_Bp->A": 0.98, "infill_[M]pB->A": 1.0}
+{"variant": "P", "pe": "rope", "obj": "mdm", "layers": 1, "seed": 1, "final_loss": 3.538938522338867, "fwd_A->B": 1.0, "sup_rev_B->A": 1.0, "rev_B->A": 1.0, "overrev_Bp->A": 1.0, "infill_[M]pB->A": 1.0}
+{"variant": "P", "pe": "alibi", "obj": "mdm", "layers": 1, "seed": 0, "final_loss": 3.829721689224243, "fwd_A->B": 1.0, "sup_rev_B->A": 1.0, "rev_B->A": 1.0, "overrev_Bp->A": 1.0, "infill_[M]pB->A": 1.0}
+{"variant": "P", "pe": "alibi", "obj": "mdm", "layers": 1, "seed": 1, "final_loss": 3.7216408252716064, "fwd_A->B": 1.0, "sup_rev_B->A": 1.0, "rev_B->A": 1.0, "overrev_Bp->A": 1.0, "infill_[M]pB->A": 1.0}
+{"variant": "P", "pe": "abs", "obj": "ar", "layers": 1, "seed": 0, "final_loss": 4.76150780741591e-05, "fwd_A->B": 1.0, "sup_rev_B->A": 1.0, "rev_B->A": 0.0, "overrev_Bp->A": 0.0}
+{"variant": "P", "pe": "abs", "obj": "ar", "layers": 1, "seed": 1, "final_loss": 1.1203239409951493e-05, "fwd_A->B": 1.0, "sup_rev_B->A": 1.0, "rev_B->A": 0.0, "overrev_Bp->A": 0.0}
+{"variant": "P", "pe": "rope", "obj": "ar", "layers": 1, "seed": 0, "final_loss": 9.937799404724501e-06, "fwd_A->B": 1.0, "sup_rev_B->A": 1.0, "rev_B->A": 0.0, "overrev_Bp->A": 0.0}
+{"variant": "P", "pe": "rope", "obj": "ar", "layers": 1, "seed": 1, "final_loss": 1.1443489711382426e-05, "fwd_A->B": 1.0, "sup_rev_B->A": 1.0, "rev_B->A": 0.0, "overrev_Bp->A": 0.0}
+{"variant": "P", "pe": "nope", "obj": "mdm", "layers": 2, "seed": 0, "final_loss": 3.960148334503174, "fwd_A->B": 1.0, "sup_rev_B->A": 1.0, "rev_B->A": 1.0, "overrev_Bp->A": 1.0, "infill_[M]pB->A": 1.0}
+{"variant": "P", "pe": "nope", "obj": "mdm", "layers": 2, "seed": 1, "final_loss": 3.8856489658355713, "fwd_A->B": 1.0, "sup_rev_B->A": 1.0, "rev_B->A": 1.0, "overrev_Bp->A": 1.0, "infill_[M]pB->A": 1.0}
+{"variant": "P", "pe": "abs", "obj": "mdm", "layers": 2, "seed": 0, "final_loss": 3.2731127738952637, "fwd_A->B": 1.0, "sup_rev_B->A": 1.0, "rev_B->A": 1.0, "overrev_Bp->A": 1.0, "infill_[M]pB->A": 1.0}
+{"variant": "P", "pe": "abs", "obj": "mdm", "layers": 2, "seed": 1, "final_loss": 3.200059175491333, "fwd_A->B": 1.0, "sup_rev_B->A": 1.0, "rev_B->A": 1.0, "overrev_Bp->A": 1.0, "infill_[M]pB->A": 1.0}
+{"variant": "P", "pe": "rope", "obj": "mdm", "layers": 2, "seed": 0, "final_loss": 3.6892969608306885, "fwd_A->B": 1.0, "sup_rev_B->A": 1.0, "rev_B->A": 1.0, "overrev_Bp->A": 1.0, "infill_[M]pB->A": 1.0}
+{"variant": "P", "pe": "rope", "obj": "mdm", "layers": 2, "seed": 1, "final_loss": 3.5329172611236572, "fwd_A->B": 1.0, "sup_rev_B->A": 1.0, "rev_B->A": 1.0, "overrev_Bp->A": 1.0, "infill_[M]pB->A": 1.0}
+{"variant": "P", "pe": "alibi", "obj": "mdm", "layers": 2, "seed": 0, "final_loss": 3.8265774250030518, "fwd_A->B": 1.0, "sup_rev_B->A": 1.0, "rev_B->A": 1.0, "overrev_Bp->A": 1.0, "infill_[M]pB->A": 1.0}
+{"variant": "P", "pe": "alibi", "obj": "mdm", "layers": 2, "seed": 1, "final_loss": 3.71828556060791, "fwd_A->B": 1.0, "sup_rev_B->A": 1.0, "rev_B->A": 1.0, "overrev_Bp->A": 1.0, "infill_[M]pB->A": 1.0}
+{"variant": "P", "pe": "abs", "obj": "ar", "layers": 2, "seed": 0, "final_loss": 5.468884774018079e-05, "fwd_A->B": 1.0, "sup_rev_B->A": 1.0, "rev_B->A": 0.0, "overrev_Bp->A": 0.0}
+{"variant": "P", "pe": "abs", "obj": "ar", "layers": 2, "seed": 1, "final_loss": 4.8885936848819256e-05, "fwd_A->B": 1.0, "sup_rev_B->A": 1.0, "rev_B->A": 0.0, "overrev_Bp->A": 0.0}
+{"variant": "P", "pe": "rope", "obj": "ar", "layers": 2, "seed": 0, "final_loss": 4.479822382563725e-05, "fwd_A->B": 1.0, "sup_rev_B->A": 1.0, "rev_B->A": 0.0, "overrev_Bp->A": 0.0}
+{"variant": "P", "pe": "rope", "obj": "ar", "layers": 2, "seed": 1, "final_loss": 5.342012082110159e-05, "fwd_A->B": 1.0, "sup_rev_B->A": 1.0, "rev_B->A": 0.0, "overrev_Bp->A": 0.0}
+{"variant": "S", "pe": "abs", "obj": "ar", "layers": 1, "seed": 0, "final_loss": 2.003249168395996, "fwd_A->B": 1.0, "rev_B->A": 0.0}
+{"variant": "S", "pe": "abs", "obj": "ar", "layers": 1, "seed": 1, "final_loss": 2.002831220626831, "fwd_A->B": 1.0, "rev_B->A": 0.0}
+{"variant": "S", "pe": "rope", "obj": "ar", "layers": 1, "seed": 0, "final_loss": 2.004277229309082, "fwd_A->B": 1.0, "rev_B->A": 0.0}
+{"variant": "S", "pe": "rope", "obj": "ar", "layers": 1, "seed": 1, "final_loss": 2.00154447555542, "fwd_A->B": 1.0, "rev_B->A": 0.0}
+{"variant": "P", "pe": "abs", "obj": "ar", "layers": 1, "seed": 0, "final_loss": 2.1920595169067383, "fwd_A->B": 1.0, "sup_rev_B->A": 1.0, "rev_B->A": 0.0, "overrev_Bp->A": 0.0}
+{"variant": "P", "pe": "abs", "obj": "ar", "layers": 1, "seed": 1, "final_loss": 2.1910741329193115, "fwd_A->B": 1.0, "sup_rev_B->A": 1.0, "rev_B->A": 0.0, "overrev_Bp->A": 0.0}

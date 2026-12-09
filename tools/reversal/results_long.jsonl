@@ -1,0 +1,9 @@
+{"T": 10, "pe": "abs", "obj": "mdm", "seed": 0, "pos_scale": 0.02, "loss": 3.24198055267334, "fwd": 1.0, "rev": 0.4875}
+{"T": 10, "pe": "abs", "obj": "mdm", "seed": 0, "pos_scale": 1.0, "loss": 3.6308822631835938, "fwd": 0.02, "rev": 0.0}
+{"T": 10, "pe": "alibi", "obj": "mdm", "seed": 0, "pos_scale": 0.02, "loss": 3.443380117416382, "fwd": 1.0, "rev": 1.0}
+{"T": 10, "pe": "alibi", "obj": "mdm", "seed": 0, "pos_scale": 1.0, "loss": 3.443380117416382, "fwd": 1.0, "rev": 1.0}
+{"T": 10, "pe": "rope", "obj": "mdm", "seed": 0, "pos_scale": 0.02, "loss": 3.25822114944458, "fwd": 1.0, "rev": 0.005}
+{"T": 10, "pe": "rope", "obj": "mdm", "seed": 0, "pos_scale": 1.0, "loss": 3.25822114944458, "fwd": 1.0, "rev": 0.005}
+{"T": 10, "pe": "rope", "obj": "mdm", "seed": 0, "pos_scale": 0.02, "loss": 3.345099687576294, "fwd": 0.9975, "rev": 0.4625, "H": 1}
+{"T": 10, "pe": "rope", "obj": "mdm", "seed": 1, "pos_scale": 0.02, "loss": 3.387396812438965, "fwd": 0.985, "rev": 0.235, "H": 1}
+{"T": 10, "pe": "rope", "obj": "mdm", "seed": 0, "pos_scale": 0.02, "loss": 3.25822114944458, "fwd": 1.0, "rev": 0.005, "H": 4}

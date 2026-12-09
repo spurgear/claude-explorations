@@ -45,6 +45,11 @@ A running list that each daily run reads, adds to, and marks off. Anyone can add
 - With nanochat's ±15 soft-cap, exact-zero float32 loss needs every rival at a margin of about 25. Does any token reach it in late SFT on repeated data? Log the share of exact-zero per-token losses. From [2026-12-08](2026-12-08-grokking-and-softmax-collapse.md).
 - During memorisation the true test label ranks about 45th of 59, not last. What sets that rank, and does it predict time to grok? From [2026-12-08](2026-12-08-grokking-and-softmax-collapse.md).
 
+- Does RoPE's reversal failure at length 10 (reverse 0.005 with 4 heads, 0.24–0.46 with 1 head) come from heads specialising by direction? Inspect per-head attention offsets and W_O·W_V content. From [2026-12-09](2026-12-09-why-diffusion-lms-reverse-facts.md).
+- Does a real RoPE MDM (LLaDA or a small one) have direction-specialised heads? Would an ALiBi or NoPE MDM of the same size reverse facts better, and at what forward cost? From [2026-12-09](2026-12-09-why-diffusion-lms-reverse-facts.md).
+- Does Pan et al.'s masked fine-tuning help a ~1B AR model on rag-lab's documents (forward recall without paraphrases), on the 4060? Is it the ordering effect alone (compare with random-order paraphrases at the same budget)? From [2026-12-09](2026-12-09-why-diffusion-lms-reverse-facts.md).
+- Over-reversal: when B has a real answer to "B parent-of ?", does a forward-only MDM still leak A, and how does that trade against reversal accuracy across position schemes? From [2026-12-09](2026-12-09-why-diffusion-lms-reverse-facts.md).
+
 ## Explored
 
 - Has the Platonic Representation Hypothesis held up since 2024? (picked by the run itself) → [2026-11-29](2026-11-29-platonic-representation-checkup.md)
@@ -57,3 +62,4 @@ A running list that each daily run reads, adds to, and marks off. Anyone can add
 - Why does averaging two networks' weights work (mode connectivity, permutation alignment, checkpoint averaging), and which symmetries does nanochat have? (picked by the run itself) → [2026-12-06](2026-12-06-why-averaging-weights-works.md)
 - Can weight averaging divide training across separate runs, and when does averaging forks beat keeping them as MoE experts (BTM vs BTX vs DiLoCo)? (raised by Jack, 2026-12-06) → [2026-12-07](2026-12-07-averaging-forks-vs-keeping-experts.md)
 - Is grokking's stall without weight decay a floating-point artefact (softmax collapse), and do StableMax and ⊥Grad fix it? (picked by the run itself) → [2026-12-08](2026-12-08-grokking-and-softmax-collapse.md)
+- Why do masked diffusion LMs escape the reversal curse: the objective, or position sharing? (picked by the run itself) → [2026-12-09](2026-12-09-why-diffusion-lms-reverse-facts.md)
