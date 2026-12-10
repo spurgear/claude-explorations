@@ -78,6 +78,7 @@ In the river-valley picture, Muon's progress along the river is capped by S₁, 
 - Did Hägele et al. retune the peak LR for each cooldown length? If not, does their 20% plateau move toward Schaipp's "decay all the way" once it is retuned?
 - Does Muon's weight decay turn the hard distance wall into a soft one, and does that make nanochat's schedule more forgiving than the toy?
 - Is nanochat's momentum warmdown (0.97 → 0.90) acting like extra LR decay, and does it change the best warmdown ratio?
+
 ## Self-report
 
 - **Curiosity before (1-5)**: 3. A schedule knob felt less exciting than recent topics, but the 65% vs 20% mismatch was a real puzzle.
