@@ -1,0 +1,60 @@
+== sgd  (alpha=1.0, sigma=0.5, final=0.0)
+  cd=0     best loss 0.04243 at lr 0.007339
+  cd=0.05  best loss 0.03307 at lr 0.007339
+  cd=0.1   best loss 0.02765 at lr 0.01077
+  cd=0.2   best loss 0.02103 at lr 0.01077
+  cd=0.35  best loss 0.01702 at lr 0.01077
+  cd=0.5   best loss 0.01606 at lr 0.01077
+  cd=0.65  best loss 0.01424 at lr 0.01581
+  cd=0.8   best loss 0.01336 at lr 0.01581
+  cd=1.0   best loss 0.01375 at lr 0.02321
+== adam  (alpha=1.0, sigma=0.5, final=0.0)
+  cd=0     best loss 0.06780 at lr 0.004642
+  cd=0.05  best loss 0.04401 at lr 0.004642
+  cd=0.1   best loss 0.03680 at lr 0.004642
+  cd=0.2   best loss 0.02904 at lr 0.006813
+  cd=0.35  best loss 0.02219 at lr 0.006813
+  cd=0.5   best loss 0.01973 at lr 0.006813
+  cd=0.65  best loss 0.01929 at lr 0.01
+  cd=0.8   best loss 0.01755 at lr 0.01
+  cd=1.0   best loss 0.01734 at lr 0.01
+== muon  (alpha=1.0, sigma=0.5, final=0.0)
+  cd=0     best loss 0.06666 at lr 0.006325
+  cd=0.05  best loss 0.05021 at lr 0.006325
+  cd=0.1   best loss 0.03903 at lr 0.006325
+  cd=0.2   best loss 0.03271 at lr 0.006325
+  cd=0.35  best loss 0.02428 at lr 0.009283
+  cd=0.5   best loss 0.02029 at lr 0.009283
+  cd=0.65  best loss 0.01875 at lr 0.009283
+  cd=0.8   best loss 0.01933 at lr 0.01363
+  cd=1.0   best loss 0.01743 at lr 0.01363
+== sgd  (alpha=1.5, sigma=0.1, final=0.0)
+  cd=0     best loss 0.00786 at lr 0.03406
+  cd=0.05  best loss 0.00259 at lr 0.03406
+  cd=0.1   best loss 0.00204 at lr 0.05
+  cd=0.2   best loss 0.00149 at lr 0.05
+  cd=0.35  best loss 0.00119 at lr 0.05
+  cd=0.5   best loss 0.00111 at lr 0.05
+  cd=0.65  best loss 0.00101 at lr 0.07339
+  cd=0.8   best loss 0.00094 at lr 0.07339
+  cd=1.0   best loss 0.00099 at lr 0.1077
+== adam  (alpha=1.5, sigma=0.1, final=0.0)
+  cd=0     best loss 0.01937 at lr 0.01
+  cd=0.05  best loss 0.00542 at lr 0.01
+  cd=0.1   best loss 0.00388 at lr 0.01468
+  cd=0.2   best loss 0.00273 at lr 0.01468
+  cd=0.35  best loss 0.00231 at lr 0.01468
+  cd=0.5   best loss 0.00203 at lr 0.02154
+  cd=0.65  best loss 0.00187 at lr 0.02154
+  cd=0.8   best loss 0.00187 at lr 0.02154
+  cd=1.0   best loss 0.00180 at lr 0.03162
+== muon  (alpha=1.5, sigma=0.1, final=0.0)
+  cd=0     best loss 0.01137 at lr 0.006325
+  cd=0.05  best loss 0.00595 at lr 0.009283
+  cd=0.1   best loss 0.00400 at lr 0.009283
+  cd=0.2   best loss 0.00268 at lr 0.009283
+  cd=0.35  best loss 0.00197 at lr 0.009283
+  cd=0.5   best loss 0.00164 at lr 0.009283
+  cd=0.65  best loss 0.00174 at lr 0.01363
+  cd=0.8   best loss 0.00155 at lr 0.01363
+  cd=1.0   best loss 0.00142 at lr 0.01363
