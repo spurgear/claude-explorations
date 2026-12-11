@@ -1,0 +1,33 @@
+bf16 diverged 17 of 1000 first-div steps [9, 20, 20, 20, 20, 20, 20, 20, 20, 20, 27, 30, 30, 36, 43, 43, 71]
+median per-step logit gap 0.0078125 p99 0.0625 max 0.125
+exact ties frac 0.003917801986704749 divs at exact tie 9
+margins: median 4.0625 frac<0.01 0.003917801986704749 frac<0.05 0.009958799888784975
+margin at divergence [0.0, 0.0, 0.0, 0.0312, 0.0, 0.0, 0.0312, 0.0, 0.0312, 0.0, 0.0312, 0.0625, 0.0312, 0.0, 0.0312, 0.0, 0.0312]
+example A: ' total cost of the second so the second day is $1000 + $100 = $<<1000+100=100'
+example B: ' total cost of the second so the second some of the second some of the tree w'
+bf16head32 diverged 5 of 1000 first-div steps [20, 20, 27, 30, 69]
+median per-step logit gap 0.0012433529 p99 0.022948414 max 0.05934167
+exact ties frac 0.0 divs at exact tie 0
+margins: median 4.062128 frac<0.01 0.001679808451692971 frac<0.05 0.010956362587907886
+margin at divergence [0.0008, 0.0007, 0.0003, 0.0051, 0.0038]
+example A: 'is 1000 x 2/5 = <<10000000000000000000000 pounds\nTh'
+example B: 'is 1000 x 2/5 = <<1000000000000000000000/5=10000000'
+fp32 diverged 0 of 1000 first-div steps []
+median per-step logit gap 3.8146973e-06 p99 7.6293945e-06 max 1.1444092e-05
+exact ties frac 0.0 divs at exact tie 0
+margins: median 4.0350833 frac<0.01 0.00185 frac<0.05 0.0118
+margin at divergence []
+bf16: steps 79126, diverged 17, flips/step 2.15e-04, steps with margin<=2*gap 1216, margin<=gap 678
+   frac margin < x: {1e-05: 0.003917801986704749, 0.0001: 0.003917801986704749, 0.001: 0.003917801986704749, 0.01: 0.003917801986704749, 0.0625: 0.009958799888784975, 0.25: 0.05702297601294139, 1: 0.1639031418244319}
+   min margin 0.0 smallest 5 [0. 0. 0. 0. 0.]
+bf16head32: steps 79771, diverged 5, flips/step 6.27e-05, steps with margin<=2*gap 94, margin<=gap 48
+   frac margin < x: {1e-05: 0.0, 0.0001: 2.5071767935715988e-05, 0.001: 0.0001880382595178699, 0.01: 0.001679808451692971, 0.0625: 0.015005453109526019, 0.25: 0.05835453987037896, 1: 0.16423261586290758}
+   min margin 3.7670135e-05 smallest 5 [3.7670135e-05 5.8174133e-05 1.2397766e-04 2.3651123e-04 2.5463104e-04]
+fp32: steps 80000, diverged 0, flips/step 0.00e+00, steps with margin<=2*gap 0, margin<=gap 0
+   frac margin < x: {1e-05: 0.0, 0.0001: 2.5e-05, 0.001: 0.000175, 0.01: 0.00185, 0.0625: 0.0160125, 0.25: 0.05975, 1: 0.167}
+   min margin 1.6212463e-05 smallest 5 [1.6212463e-05 6.1511993e-05 1.7738342e-04 1.9788742e-04 3.8909912e-04]
+bf16same diverged 0 of 1000 first-div steps []
+median per-step logit gap 0.0 p99 0.0 max 0.0
+exact ties frac 0.0039125 divs at exact tie 0
+margins: median 4.0625 frac<0.01 0.0039125 frac<0.05 0.0099875
+margin at divergence []

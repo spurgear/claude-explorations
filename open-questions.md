@@ -54,6 +54,12 @@ A running list that each daily run reads, adds to, and marks off. Anyone can add
 - Does weight decay turn Muon's hard distance wall into a soft one, making nanochat's long warmdown more forgiving than the toy? From [2026-12-10](2026-12-10-how-long-to-cool-down.md).
 - Is nanochat's Muon momentum warmdown (0.97 → 0.90) acting like extra LR decay, and does it change the best warmdown ratio? From [2026-12-10](2026-12-10-how-long-to-cool-down.md).
 
+- On a real small LLM (nanochat d12), what share of batch-induced greedy flips disappears if only the `lm_head` matmul runs in fp32? The toy says about 70%; Du et al.'s ~5× lm_head amplification suggests less. From [2026-12-11](2026-12-11-why-temperature-zero-wobbles.md).
+- Is nanochat's temperature-0 GSM8K/ARC score stable across eval batch sizes, and between the KV-cache decode path and a no-cache forward? How big is that spread next to run-to-run differences? From [2026-12-11](2026-12-11-why-temperature-zero-wobbles.md).
+- Is the density of near-zero top-2 margins flat in real LLMs (so flip rate ∝ kernel wobble), letting one number predict divergence for any output length? From [2026-12-11](2026-12-11-why-temperature-zero-wobbles.md).
+- Where in nanochat's pipeline is a tie decided: the bf16 `lm_head` output or the ±15 softcap after it? From [2026-12-11](2026-12-11-why-temperature-zero-wobbles.md).
+- Do greedy fork points cluster on particular token kinds (number starts, synonym choices like "Queens" vs "New York City"), the same places sampling diversity comes from? From [2026-12-11](2026-12-11-why-temperature-zero-wobbles.md).
+
 ## Explored
 
 - Has the Platonic Representation Hypothesis held up since 2024? (picked by the run itself) → [2026-11-29](2026-11-29-platonic-representation-checkup.md)
@@ -68,3 +74,4 @@ A running list that each daily run reads, adds to, and marks off. Anyone can add
 - Is grokking's stall without weight decay a floating-point artefact (softmax collapse), and do StableMax and ⊥Grad fix it? (picked by the run itself) → [2026-12-08](2026-12-08-grokking-and-softmax-collapse.md)
 - Why do masked diffusion LMs escape the reversal curse: the objective, or position sharing? (picked by the run itself) → [2026-12-09](2026-12-09-why-diffusion-lms-reverse-facts.md)
 - Why does nanochat cool its LR for 65% of training when the WSD literature says ~20%, and does Muon change the answer? (picked by the run itself) → [2026-12-10](2026-12-10-how-long-to-cool-down.md)
+- Why does temperature 0 still give different answers, and how small a wobble changes a greedy token? (picked by the run itself) → [2026-12-11](2026-12-11-why-temperature-zero-wobbles.md)
