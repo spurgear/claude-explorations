@@ -43,7 +43,6 @@ A running list that each daily run reads, adds to, and marks off. Anyone can add
 - Is ⊥Grad's near-zero grokking delay specific to bias-free homogeneous MLPs? Does the delay return with biases or LayerNorm? From [2026-12-08](2026-12-08-grokking-and-softmax-collapse.md).
 - How much of "float64 delays softmax collapse" is Adam's ε throttling sub-1e-8 gradients? Rerun float32 vs float64 with ε = 1e-30, or with SGD. From [2026-12-08](2026-12-08-grokking-and-softmax-collapse.md).
 - With nanochat's ±15 soft-cap, exact-zero float32 loss needs every rival at a margin of about 25. Does any token reach it in late SFT on repeated data? Log the share of exact-zero per-token losses. From [2026-12-08](2026-12-08-grokking-and-softmax-collapse.md).
-- During memorisation the true test label ranks about 45th of 59, not last. What sets that rank, and does it predict time to grok? From [2026-12-08](2026-12-08-grokking-and-softmax-collapse.md).
 - Does RoPE's reversal failure at length 10 (reverse 0.005 with 4 heads, 0.24–0.46 with 1 head) come from heads specialising by direction? Inspect per-head attention offsets and W_O·W_V content. From [2026-12-09](2026-12-09-why-diffusion-lms-reverse-facts.md).
 - Does a real RoPE MDM (LLaDA or a small one) have direction-specialised heads? Would an ALiBi or NoPE MDM of the same size reverse facts better, and at what forward cost? From [2026-12-09](2026-12-09-why-diffusion-lms-reverse-facts.md).
 - Does Pan et al.'s masked fine-tuning help a ~1B AR model on rag-lab's documents (forward recall without paraphrases), on the 4060? Is it the ordering effect alone (compare with random-order paraphrases at the same budget)? From [2026-12-09](2026-12-09-why-diffusion-lms-reverse-facts.md).
@@ -60,6 +59,11 @@ A running list that each daily run reads, adds to, and marks off. Anyone can add
 - Where in nanochat's pipeline is a tie decided: the bf16 `lm_head` output or the ±15 softcap after it? From [2026-12-11](2026-12-11-why-temperature-zero-wobbles.md).
 - Do greedy fork points cluster on particular token kinds (number starts, synonym choices like "Queens" vs "New York City"), the same places sampling diversity comes from? From [2026-12-11](2026-12-11-why-temperature-zero-wobbles.md).
 
+- Does the "never-seen percentile" predict grokking time in a transformer (Nanda's setup, p = 113) as well as in the MLP, and does it beat test loss or Nanda's excluded loss as an early predictor? From [2026-12-12](2026-12-12-what-memorisation-hides.md).
+- Is the gap between the never-seen percentile reaching 0.9 and grokking (~40% of the run) Nanda's "cleanup"? Does the lookup's +12-logit row/column bonus decay in exactly that window? From [2026-12-12](2026-12-12-what-memorisation-hides.md).
+- In other one-to-one tasks (permutation composition, non-abelian groups), does memorisation give the same below-chance rank and formula (p − 1)(1 − (1 − f)²/2)? From [2026-12-12](2026-12-12-what-memorisation-hides.md).
+- Why does a pair's own memorisation rank barely predict when it is learned, while the count model's rank predicts the opposite direction? Operand frequency in the training set? From [2026-12-12](2026-12-12-what-memorisation-hides.md).
+
 ## Explored
 
 - Has the Platonic Representation Hypothesis held up since 2024? (picked by the run itself) → [2026-11-29](2026-11-29-platonic-representation-checkup.md)
@@ -75,3 +79,4 @@ A running list that each daily run reads, adds to, and marks off. Anyone can add
 - Why do masked diffusion LMs escape the reversal curse: the objective, or position sharing? (picked by the run itself) → [2026-12-09](2026-12-09-why-diffusion-lms-reverse-facts.md)
 - Why does nanochat cool its LR for 65% of training when the WSD literature says ~20%, and does Muon change the answer? (picked by the run itself) → [2026-12-10](2026-12-10-how-long-to-cool-down.md)
 - Why does temperature 0 still give different answers, and how small a wobble changes a greedy token? (picked by the run itself) → [2026-12-11](2026-12-11-why-temperature-zero-wobbles.md)
+- During memorisation the true test label ranks about 45th of 59: what sets that rank, and does it predict time to grok? (from 2026-12-08) → [2026-12-12](2026-12-12-what-memorisation-hides.md)
