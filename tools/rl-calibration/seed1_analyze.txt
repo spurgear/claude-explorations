@@ -1,0 +1,21 @@
+Bayes acc 0.576 base acc 0.573
+base                         acc 0.573 conf 0.574 ece 0.002 auroc 0.780
+RL beta=0.0                  acc 0.575 conf 0.899 ece 0.324 auroc 0.728
+  power p0^6.85              acc 0.573 conf 0.899 ece 0.326 auroc 0.764
+    corr(RL conf, power conf) = 0.697, mean abs diff 0.066
+  RL temp-scaled T=5.35      acc 0.575 conf 0.568 ece 0.024 auroc 0.753
+    spearman RL conf vs base conf 0.780, vs base top-2 margin 0.867
+RL beta=0.1                  acc 0.575 conf 0.830 ece 0.255 auroc 0.752
+  theory p0·exp(p0/b)        acc 0.573 conf 0.831 ece 0.258 auroc 0.774
+    corr(RL conf, theory conf) = 0.846, mean abs diff 0.072
+  power p0^3.80              acc 0.573 conf 0.830 ece 0.257 auroc 0.768
+    corr(RL conf, power conf) = 0.884, mean abs diff 0.057
+  RL temp-scaled T=3.20      acc 0.575 conf 0.576 ece 0.023 auroc 0.771
+    spearman RL conf vs base conf 0.882, vs base top-2 margin 0.940
+RL beta=0.3                  acc 0.575 conf 0.707 ece 0.132 auroc 0.777
+  theory p0·exp(p0/b)        acc 0.573 conf 0.719 ece 0.146 auroc 0.778
+    corr(RL conf, theory conf) = 0.990, mean abs diff 0.026
+  power p0^1.85              acc 0.573 conf 0.709 ece 0.136 auroc 0.776
+    corr(RL conf, power conf) = 0.992, mean abs diff 0.021
+  RL temp-scaled T=1.85      acc 0.575 conf 0.575 ece 0.003 auroc 0.780
+    spearman RL conf vs base conf 0.985, vs base top-2 margin 0.975

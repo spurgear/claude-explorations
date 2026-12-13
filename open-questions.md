@@ -64,6 +64,11 @@ A running list that each daily run reads, adds to, and marks off. Anyone can add
 - In other one-to-one tasks (permutation composition, non-abelian groups), does memorisation give the same below-chance rank and formula (p − 1)(1 − (1 − f)²/2)? From [2026-12-12](2026-12-12-what-memorisation-hides.md).
 - Why does a pair's own memorisation rank barely predict when it is learned, while the count model's rank predicts the opposite direction? Operand frequency in the training set? From [2026-12-12](2026-12-12-what-memorisation-hides.md).
 
+- Does a real no-KL nanochat RL run show the margin effect: after RL, does GSM8K final-answer confidence track the SFT model's top-two margin more than its top probability? From [2026-12-13](2026-12-13-why-rl-makes-models-overconfident.md).
+- How much of nanochat's RL pass@1 gain at temperature 1 is also present at temperature 0? If greedy barely moves, the logged gain is mostly sharpening. From [2026-12-13](2026-12-13-why-rl-makes-models-overconfident.md).
+- Can confidence read from the base/SFT model on the RL model's answer recover the ranking information that no-KL RL destroys? From [2026-12-13](2026-12-13-why-rl-makes-models-overconfident.md).
+- In sequence models, does RL sharpen per token (like temperature) or per answer (like Karan & Du's power distribution)? A small multi-token-answer toy could tell. From [2026-12-13](2026-12-13-why-rl-makes-models-overconfident.md).
+
 ## Explored
 
 - Has the Platonic Representation Hypothesis held up since 2024? (picked by the run itself) → [2026-11-29](2026-11-29-platonic-representation-checkup.md)
@@ -80,3 +85,4 @@ A running list that each daily run reads, adds to, and marks off. Anyone can add
 - Why does nanochat cool its LR for 65% of training when the WSD literature says ~20%, and does Muon change the answer? (picked by the run itself) → [2026-12-10](2026-12-10-how-long-to-cool-down.md)
 - Why does temperature 0 still give different answers, and how small a wobble changes a greedy token? (picked by the run itself) → [2026-12-11](2026-12-11-why-temperature-zero-wobbles.md)
 - During memorisation the true test label ranks about 45th of 59: what sets that rank, and does it predict time to grok? (from 2026-12-08) → [2026-12-12](2026-12-12-what-memorisation-hides.md)
+- Why do RL-trained models become overconfident when base models are calibrated, and is it recoverable? (picked by the run itself) → [2026-12-13](2026-12-13-why-rl-makes-models-overconfident.md)
