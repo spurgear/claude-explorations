@@ -1,0 +1,15 @@
+Spearman(entropy lost, q_top) = -0.192
+Spearman(entropy lost, top-2 margin) = -0.126
+Spearman(entropy lost, base within-answer entropy) = 0.917
+Spearman(relative loss, q_top) [base entropy>0.3, n=2868] = -0.050
+  q_top in [0,0.3): n=612, kept 0.06 of within-answer entropy
+  q_top in [0.3,0.45): n=1565, kept 0.06 of within-answer entropy
+  q_top in [0.45,0.6): n=549, kept 0.06 of within-answer entropy
+  q_top in [0.6,1.01): n=142, kept 0.12 of within-answer entropy
+
+Two equally correct paths (base 0.3 and 0.2) + a wrong one (0.5), reward 1 vs 0, exact PG:
+  t=0: p=[0.3 0.2 0.5], share of correct mass on path a = 0.600
+  t=50: p=[0.741 0.23  0.029], share of correct mass on path a = 0.763
+  t=200: p=[0.844 0.15  0.006], share of correct mass on path a = 0.850
+  t=1000: p=[0.921 0.078 0.001], share of correct mass on path a = 0.922
+  t=4000: p=[0.958 0.041 0.   ], share of correct mass on path a = 0.959

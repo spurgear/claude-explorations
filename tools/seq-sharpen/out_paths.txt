@@ -1,0 +1,6 @@
+exact   beta=0.0 steps=3000: reward 0.389, mass on majority answer 0.996, mode answer = majority in 0.996; within-answer path entropy 0.061 (base 1.144); collapsed (>0.9 on one path) 0.947; of those, winner = most likely base path 0.899, = purity-greedy path 0.397
+sampled beta=0.0 steps=3000: reward 0.388, mass on majority answer 0.947, mode answer = majority in 0.953; within-answer path entropy 0.186 (base 1.144); collapsed (>0.9 on one path) 0.839; of those, winner = most likely base path 0.829, = purity-greedy path 0.392
+sampled beta=0.0 steps=10000: reward 0.388, mass on majority answer 0.957, mode answer = majority in 0.959; within-answer path entropy 0.131 (base 1.144); collapsed (>0.9 on one path) 0.890; of those, winner = most likely base path 0.806, = purity-greedy path 0.384
+sampled beta=0.1 steps=10000: reward 0.364, mass on majority answer 0.739, mode answer = majority in 0.909; within-answer path entropy 1.091 (base 1.144); collapsed (>0.9 on one path) 0.095; of those, winner = most likely base path 0.969, = purity-greedy path 0.696
+chance of guessing winner uniformly among top-answer leaves: 0.088
+most-likely-path and purity-greedy agree in 0.385

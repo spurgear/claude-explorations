@@ -67,7 +67,11 @@ A running list that each daily run reads, adds to, and marks off. Anyone can add
 - Does a real no-KL nanochat RL run show the margin effect: after RL, does GSM8K final-answer confidence track the SFT model's top-two margin more than its top probability? From [2026-12-13](2026-12-13-why-rl-makes-models-overconfident.md).
 - How much of nanochat's RL pass@1 gain at temperature 1 is also present at temperature 0? If greedy barely moves, the logged gain is mostly sharpening. From [2026-12-13](2026-12-13-why-rl-makes-models-overconfident.md).
 - Can confidence read from the base/SFT model on the RL model's answer recover the ranking information that no-KL RL destroys? From [2026-12-13](2026-12-13-why-rl-makes-models-overconfident.md).
-- In sequence models, does RL sharpen per token (like temperature) or per answer (like Karan & Du's power distribution)? A small multi-token-answer toy could tell. From [2026-12-13](2026-12-13-why-rl-makes-models-overconfident.md).
+
+- Does within-answer path collapse show up in a real RL'd model? Cluster many correct GSM8K solutions from nanochat's SFT and RL checkpoints by their steps and count distinct routes; the toy predicts RL keeps mostly the SFT model's most common route. From [2026-12-14 am](2026-12-14-am-what-rl-sharpens.md).
+- Does a small KL term or entropy bonus restore route diversity without costing answer accuracy in a real model, as it does completely in the toy? From [2026-12-14 am](2026-12-14-am-what-rl-sharpens.md).
+- With a shared-parameter network instead of a tabular policy, does the softmax gravity well still pick the base's favourite path, or does generalisation pick the path that's easiest to represent? From [2026-12-14 am](2026-12-14-am-what-rl-sharpens.md).
+- Does an escort-style parametrisation (Mei et al.) or a per-answer normalised advantage avoid within-answer path collapse in the toy? From [2026-12-14 am](2026-12-14-am-what-rl-sharpens.md).
 
 ## Explored
 
@@ -86,3 +90,4 @@ A running list that each daily run reads, adds to, and marks off. Anyone can add
 - Why does temperature 0 still give different answers, and how small a wobble changes a greedy token? (picked by the run itself) → [2026-12-11](2026-12-11-why-temperature-zero-wobbles.md)
 - During memorisation the true test label ranks about 45th of 59: what sets that rank, and does it predict time to grok? (from 2026-12-08) → [2026-12-12](2026-12-12-what-memorisation-hides.md)
 - Why do RL-trained models become overconfident when base models are calibrated, and is it recoverable? (picked by the run itself) → [2026-12-13](2026-12-13-why-rl-makes-models-overconfident.md)
+- In sequence models, does RL sharpen per token, per sequence (power), or per answer? (from 2026-12-13) → [2026-12-14 am](2026-12-14-am-what-rl-sharpens.md)
