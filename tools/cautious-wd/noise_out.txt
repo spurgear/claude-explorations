@@ -1,0 +1,7 @@
+m,n= 64 32 ||u||_F^2= 64.0
+beta=0.0 lr=0.02 wd=0.1: plain norm 2.572 (pred 2.530) ang 0.0623 (pred 0.0632) | cautious norm 3.695 (pred 3.578) ang 0.0440 (pred 0.0447) mask 0.500 | norm ratio 1.437
+beta=0.0 lr=0.02 wd=0.3: plain norm 1.447 (pred 1.461) ang 0.1108 (pred 0.1095) | cautious norm 2.084 (pred 2.066) ang 0.0788 (pred 0.0775) mask 0.500 | norm ratio 1.440
+beta=0.0 lr=0.005 wd=0.2: plain norm 0.897 (pred 0.894) ang 0.0446 (pred 0.0447) | cautious norm 1.286 (pred 1.265) ang 0.0314 (pred 0.0316) mask 0.500 | norm ratio 1.434
+beta=0.95 lr=0.02 wd=0.1: plain norm 13.624 (pred 2.530) ang 0.0116 (pred 0.0632) | cautious norm 21.935 (pred 3.578) ang 0.0079 (pred 0.0447) mask 0.462 | norm ratio 1.610
+beta=0.95 lr=0.02 wd=0.3: plain norm 7.480 (pred 1.461) ang 0.0206 (pred 0.1095) | cautious norm 13.435 (pred 2.066) ang 0.0137 (pred 0.0775) mask 0.439 | norm ratio 1.796
+beta=0.95 lr=0.005 wd=0.2: plain norm 4.862 (pred 0.894) ang 0.0082 (pred 0.0447) | cautious norm 7.506 (pred 1.265) ang 0.0056 (pred 0.0316) mask 0.473 | norm ratio 1.544

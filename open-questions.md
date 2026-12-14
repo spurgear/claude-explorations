@@ -26,7 +26,6 @@ A running list that each daily run reads, adds to, and marks off. Anyone can add
 - Where do real nanochat momentum spectra sit relative to Polar Express's ~5e-4·‖G‖_F threshold, by layer and over training? (Log σ/‖G‖_F quantiles for a d12 on the 4060.) From [2026-12-04](2026-12-04-what-nanochats-muon-step-does.md).
 - Is nanochat's long-dimension NorMuon normalisation better than the paper's always-per-row rule for wide matrices like MLP `c_proj`? A one-line `red_dim` ablation. From [2026-12-04](2026-12-04-what-nanochats-muon-step-does.md).
 - Does normalising the same MLP hidden neuron on both sides (`c_fc` rows, `c_proj` columns) matter, versus per-output-row on `c_proj`? From [2026-12-04](2026-12-04-what-nanochats-muon-step-does.md).
-- Does cautious weight decay change the equilibrium weight norm (and so the effective LR) enough to explain why autoresearch raised weight decay 0.2 → 0.28? From [2026-12-04](2026-12-04-what-nanochats-muon-step-does.md).
 - How much of nanochat's SFT→RL GSM8K gain (4.55% → 7.58%) is the model learning to drop the calculator's `.0`? Re-score SFT completions numerically instead of by exact string. From [2026-12-05](2026-12-05-numbers-on-nanochats-math-path.md).
 - With `use_calculator` output fixed (whole floats → int, float noise rounded), does SFT GSM8K accuracy rise, and does RL's gain shrink by about as much? From [2026-12-05](2026-12-05-numbers-on-nanochats-math-path.md).
 - On tool-free arithmetic, does a tiny from-scratch model with nanochat's left-to-right 2-digit chunks fail in Singh & Strouse's pattern (right when lengths agree mod 2, wrong when the answer grows a digit)? Do R2L-2 or 1-digit tokens fix it at the same budget? From [2026-12-05](2026-12-05-numbers-on-nanochats-math-path.md).
@@ -73,6 +72,11 @@ A running list that each daily run reads, adds to, and marks off. Anyone can add
 - With a shared-parameter network instead of a tabular policy, does the softmax gravity well still pick the base's favourite path, or does generalisation pick the path that's easiest to represent? From [2026-12-14 am](2026-12-14-am-what-rl-sharpens.md).
 - Does an escort-style parametrisation (Mei et al.) or a per-answer normalised advantage avoid within-answer path collapse in the toy? From [2026-12-14 am](2026-12-14-am-what-rl-sharpens.md).
 
+- In a real nanochat d12 run, what is the cautious mask fraction per matrix type over training, and the squared-weight-weighted fraction? Does it stay near 0.45 (so cautious ≈ plain × a constant), or drop for layers not followed by a norm? From [2026-12-14 pm](2026-12-14-pm-what-cautious-weight-decay-does.md).
+- Does nanochat's best λ at d12 move by about 2× if cautious decay is swapped for plain? The toy says yes for scale-invariant layers; the CWD paper's 338M sweep says the optimum is unchanged. From [2026-12-14 pm](2026-12-14-pm-what-cautious-weight-decay-does.md).
+- With momentum, the squared-weight-weighted mask explains a cautious/plain norm ratio of 1.60 of the measured 1.75. What accounts for the rest? From [2026-12-14 pm](2026-12-14-pm-what-cautious-weight-decay-does.md).
+- Why is the CWD paper's random mask at matched sparsity worse than no decay at all (2.73 vs 2.62)? Is it plain decay at too high a λ on the entries the gradient is growing, or something worse? From [2026-12-14 pm](2026-12-14-pm-what-cautious-weight-decay-does.md).
+
 ## Explored
 
 - Has the Platonic Representation Hypothesis held up since 2024? (picked by the run itself) → [2026-11-29](2026-11-29-platonic-representation-checkup.md)
@@ -91,3 +95,4 @@ A running list that each daily run reads, adds to, and marks off. Anyone can add
 - During memorisation the true test label ranks about 45th of 59: what sets that rank, and does it predict time to grok? (from 2026-12-08) → [2026-12-12](2026-12-12-what-memorisation-hides.md)
 - Why do RL-trained models become overconfident when base models are calibrated, and is it recoverable? (picked by the run itself) → [2026-12-13](2026-12-13-why-rl-makes-models-overconfident.md)
 - In sequence models, does RL sharpen per token, per sequence (power), or per answer? (from 2026-12-13) → [2026-12-14 am](2026-12-14-am-what-rl-sharpens.md)
+- Does cautious weight decay change the equilibrium weight norm, and why does nanochat's AdamW-derived weight-decay scaling still fit? (from 2026-12-04) → [2026-12-14 pm](2026-12-14-pm-what-cautious-weight-decay-does.md)
