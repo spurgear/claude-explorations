@@ -77,6 +77,11 @@ A running list that each daily run reads, adds to, and marks off. Anyone can add
 - With momentum, the squared-weight-weighted mask explains a cautious/plain norm ratio of 1.60 of the measured 1.75. What accounts for the rest? From [2026-12-14 pm](2026-12-14-pm-what-cautious-weight-decay-does.md).
 - Why is the CWD paper's random mask at matched sparsity worse than no decay at all (2.73 vs 2.62)? Is it plain decay at too high a λ on the entries the gradient is growing, or something worse? From [2026-12-14 pm](2026-12-14-pm-what-cautious-weight-decay-does.md).
 
+- Are real LM heads (GPT-2 small→XL, Pythia 70M→2.8B) closer to random packing or to learned, sign-skewed packing? Compare m·E[c₊²] vs m·E[c₋²] and the positive overlap tail, weighted by how often token pairs compete, against random vectors at the same m (runnable on the 4060). From [2026-12-15 am](2026-12-15-am-superposition-and-scaling.md).
+- In the superposition toy, does the learned-vs-random loss gap depend only on the crowding ratio n/m once training is long enough, making the local width exponent a function of n/m? From [2026-12-15 am](2026-12-15-am-superposition-and-scaling.md).
+- With a softmax/cross-entropy output instead of ReLU + squared error, does learned packing still beat the random 1/m law by a growing factor? From [2026-12-15 am](2026-12-15-am-superposition-and-scaling.md).
+- Liu et al.'s 2(α − 1) conjecture predicts exponent 1 at α = 1.5; the toy gave 1.5 → 2.3. Is there a closed form for sign-skewed learned packing that predicts the curve? From [2026-12-15 am](2026-12-15-am-superposition-and-scaling.md).
+
 ## Explored
 
 - Has the Platonic Representation Hypothesis held up since 2024? (picked by the run itself) → [2026-11-29](2026-11-29-platonic-representation-checkup.md)
@@ -96,3 +101,4 @@ A running list that each daily run reads, adds to, and marks off. Anyone can add
 - Why do RL-trained models become overconfident when base models are calibrated, and is it recoverable? (picked by the run itself) → [2026-12-13](2026-12-13-why-rl-makes-models-overconfident.md)
 - In sequence models, does RL sharpen per token, per sequence (power), or per answer? (from 2026-12-13) → [2026-12-14 am](2026-12-14-am-what-rl-sharpens.md)
 - Does cautious weight decay change the equilibrium weight norm, and why does nanochat's AdamW-derived weight-decay scaling still fit? (from 2026-12-04) → [2026-12-14 pm](2026-12-14-pm-what-cautious-weight-decay-does.md)
+- Does superposition explain loss ∝ 1/width (Liu, Liu & Gore 2025), and does learned packing do better than random directions? (picked by the run itself) → [2026-12-15 am](2026-12-15-am-superposition-and-scaling.md)
