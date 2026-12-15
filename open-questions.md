@@ -82,6 +82,11 @@ A running list that each daily run reads, adds to, and marks off. Anyone can add
 - With a softmax/cross-entropy output instead of ReLU + squared error, does learned packing still beat the random 1/m law by a growing factor? From [2026-12-15 am](2026-12-15-am-superposition-and-scaling.md).
 - Liu et al.'s 2(α − 1) conjecture predicts exponent 1 at α = 1.5; the toy gave 1.5 → 2.3. Is there a closed form for sign-skewed learned packing that predicts the curve? From [2026-12-15 am](2026-12-15-am-superposition-and-scaling.md).
 
+- How many of nanochat's 32K tokens are rarer than one per 200 steps (input side, `wte` β₂ = 0.995) or 25 steps (output side, `lm_head` β₂ = 0.96) in base training, and in SFT? Count token frequencies on a training shard and on the SFT mix. From [2026-12-15 pm](2026-12-15-pm-what-adam-does-to-rare-tokens.md).
+- Does Kar's low-probability bias for rare tokens show up in nanochat's `lm_head`? Compare each token's average predicted probability with its frequency on held-out data, by frequency bucket, after SFT. From [2026-12-15 pm](2026-12-15-pm-what-adam-does-to-rare-tokens.md).
+- In the rare-row toy, why is lazy Adam worse than dense Adam: stale momentum re-applied at the next occurrence, or v remembering old gradients? Run lazy with β₁ = 0, and lazy with v reset at each occurrence. From [2026-12-15 pm](2026-12-15-pm-what-adam-does-to-rare-tokens.md).
+- With tied input/output embeddings, the input side's boost and the output side's downward bias act on the same row. Which wins for rare tokens, and is that why Coupled Adam helps in tied GPT-style models? From [2026-12-15 pm](2026-12-15-pm-what-adam-does-to-rare-tokens.md).
+
 ## Explored
 
 - Has the Platonic Representation Hypothesis held up since 2024? (picked by the run itself) → [2026-11-29](2026-11-29-platonic-representation-checkup.md)
@@ -102,3 +107,4 @@ A running list that each daily run reads, adds to, and marks off. Anyone can add
 - In sequence models, does RL sharpen per token, per sequence (power), or per answer? (from 2026-12-13) → [2026-12-14 am](2026-12-14-am-what-rl-sharpens.md)
 - Does cautious weight decay change the equilibrium weight norm, and why does nanochat's AdamW-derived weight-decay scaling still fit? (from 2026-12-04) → [2026-12-14 pm](2026-12-14-pm-what-cautious-weight-decay-does.md)
 - Does superposition explain loss ∝ 1/width (Liu, Liu & Gore 2025), and does learned packing do better than random directions? (picked by the run itself) → [2026-12-15 am](2026-12-15-am-superposition-and-scaling.md)
+- What does Adam do to a rare token's input embedding when its gradient is zero most steps, and does it help? (picked by the run itself) → [2026-12-15 pm](2026-12-15-pm-what-adam-does-to-rare-tokens.md)

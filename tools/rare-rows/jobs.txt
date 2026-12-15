@@ -1,0 +1,16 @@
+adam 0.1
+adam 0.3
+adam 1.0
+adam 0.1 {"b2":0.95}
+adam 0.3 {"b2":0.95}
+adam 0.1 {"b1":0.9,"b2":0.999}
+adam 0.3 {"b1":0.9,"b2":0.999}
+coupled 0.1
+coupled 0.3
+coupled 1.0
+lazy 0.1
+lazy 0.3
+lazy 1.0
+sgd 30
+sgd 100
+sgd 300

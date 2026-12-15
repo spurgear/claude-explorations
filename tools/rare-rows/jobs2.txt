@@ -1,0 +1,8 @@
+{"opt":"adam","lr":0.3,"kw":{"b2":0.95}}
+{"opt":"adam","lr":0.3,"kw":{"b1":0.9,"b2":0.999}}
+{"opt":"adam","lr":0.3}
+{"opt":"lazy","lr":3.0}
+{"opt":"adam","lr":0.3,"kw":{"seed":1}}
+{"opt":"lazy","lr":1.0,"kw":{"seed":1}}
+{"opt":"sgd","lr":1000}
+{"opt":"coupled","lr":0.03}
