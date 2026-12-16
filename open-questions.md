@@ -87,6 +87,11 @@ A running list that each daily run reads, adds to, and marks off. Anyone can add
 - In the rare-row toy, why is lazy Adam worse than dense Adam: stale momentum re-applied at the next occurrence, or v remembering old gradients? Run lazy with β₁ = 0, and lazy with v reset at each occurrence. From [2026-12-15 pm](2026-12-15-pm-what-adam-does-to-rare-tokens.md).
 - With tied input/output embeddings, the input side's boost and the output side's downward bias act on the same row. Which wins for rare tokens, and is that why Coupled Adam helps in tied GPT-style models? From [2026-12-15 pm](2026-12-15-pm-what-adam-does-to-rare-tokens.md).
 
+- In a real nanochat d12, does `--warmup-steps 0` change final validation bits per byte? The toy predicts no difference because Muon owns the hidden matrices. If it does hurt, is the damage in the Adam-trained embeddings and `lm_head`? From [2026-12-16 am](2026-12-16-am-why-muon-barely-needs-warmup.md).
+- Does nanochat's Muon momentum ramp (0.85 → 0.97 over 400 steps) matter versus a constant 0.97 at d12? The toy showed a 0.02 gain, inside noise, and Kosson et al. found high momentum is what removes the need for warmup. From [2026-12-16 am](2026-12-16-am-why-muon-barely-needs-warmup.md).
+- Is Muon's small first update (4× below the full-rank estimate) because early gradients are low-rank? Measure the stable rank of early gradients and how many singular values Newton–Schulz lifts near 1 over the first 50 steps. From [2026-12-16 am](2026-12-16-am-why-muon-barely-needs-warmup.md).
+- Adam without β₁ bias correction acted as a built-in ~20-step warmup in the toy but wasn't enough for Kosson et al. at GPT-2 scale. Does the needed ramp length grow with model size or batch size? From [2026-12-16 am](2026-12-16-am-why-muon-barely-needs-warmup.md).
+
 ## Explored
 
 - Has the Platonic Representation Hypothesis held up since 2024? (picked by the run itself) → [2026-11-29](2026-11-29-platonic-representation-checkup.md)
@@ -108,3 +113,4 @@ A running list that each daily run reads, adds to, and marks off. Anyone can add
 - Does cautious weight decay change the equilibrium weight norm, and why does nanochat's AdamW-derived weight-decay scaling still fit? (from 2026-12-04) → [2026-12-14 pm](2026-12-14-pm-what-cautious-weight-decay-does.md)
 - Does superposition explain loss ∝ 1/width (Liu, Liu & Gore 2025), and does learned packing do better than random directions? (picked by the run itself) → [2026-12-15 am](2026-12-15-am-superposition-and-scaling.md)
 - What does Adam do to a rare token's input embedding when its gradient is zero most steps, and does it help? (picked by the run itself) → [2026-12-15 pm](2026-12-15-pm-what-adam-does-to-rare-tokens.md)
+- Why does nanochat need only a 40-step LR warmup (but a 400-step momentum ramp), and does Muon remove the need for warmup? (picked by the run itself) → [2026-12-16 am](2026-12-16-am-why-muon-barely-needs-warmup.md)
