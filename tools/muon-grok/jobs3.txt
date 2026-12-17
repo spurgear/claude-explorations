@@ -1,0 +1,4 @@
+mh_wd1_long 1 muon_hidden 1 16000 0
+mh_wdm015_long 0.15 muon_hidden 1 16000 0
+mh_wdm015_ns1 0.15 muon_hidden 1 8000 0 3e-3 0.02 0 1
+mh_wdm015_ns2 0.15 muon_hidden 1 8000 0 3e-3 0.02 0 2

@@ -1,0 +1,12 @@
+adam_wd0 adam 0 8000 0
+adam_wd1 adam 1 8000 0
+mh_wd0 muon_hidden 0 8000 0
+mh_wd1 muon_hidden 1 8000 0
+ma_wd0 muon_all 0 8000 0
+ma_wd1 muon_all 1 8000 0
+mh_lr005_wd0 muon_hidden 0 8000 0 3e-3 0.005
+mh_lr005_wd1 muon_hidden 1 8000 0 3e-3 0.005
+ma_lr005_wd1 muon_all 1 8000 0 3e-3 0.005
+ma_lr005_wd0 muon_all 0 8000 0 3e-3 0.005
+mh_perp_wd0 muon_hidden 0 4000 0 3e-3 0.02 1
+adam_perp_wd0 adam 0 4000 0 3e-3 0.02 1

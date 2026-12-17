@@ -1,0 +1,12 @@
+mh_wdm015 0.15 muon_hidden 1 8000 0
+mh_wdm005 0.05 muon_hidden 1 8000 0
+mh_wdm015_lr005 0.15 muon_hidden 1 8000 0 3e-3 0.005
+ma_wdm015 0.15 muon_all 1 8000 0
+adam_wd1_s1 1 adam 1 8000 1
+mh_wdm015_s1 0.15 muon_hidden 1 8000 1
+sn_wdm1 1 scalenorm_hidden 1 8000 0
+sn_wdm015 0.15 scalenorm_hidden 1 8000 0
+oh_wdm015 0.15 ortho_hidden 1 8000 0
+mh_wdm015_s2 0.15 muon_hidden 1 8000 2
+adam_wd1_s2 1 adam 1 8000 2
+mh_wdm1_s1 1 muon_hidden 1 8000 1

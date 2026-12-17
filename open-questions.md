@@ -97,6 +97,11 @@ A running list that each daily run reads, adds to, and marks off. Anyone can add
 - In a trained, unconstrained linear transformer, do the per-layer singular-value ratios of the prompt's inputs fall like GD++'s (2.2 → 1.4 → 1.1)? A direct test of "the network is whitening". From [2026-12-16 pm](2026-12-16-pm-is-in-context-learning-gradient-descent.md).
 - Fu et al. report ~3 Newton iterations per layer in softmax GPT-2 models, far faster than ~1.5× whitening per linear layer. What do softmax attention or the MLP add? From [2026-12-16 pm](2026-12-16-pm-is-in-context-learning-gradient-descent.md).
 
+- Does Muon's grokking slowdown in a bias-free MLP flip to a speed-up in a one-layer transformer at the same width? Compare the stable rank of W_Q W_Kᵀ and W_O W_V, not just of each factor. From [2026-12-17 am](2026-12-17-am-does-muon-grok-faster.md).
+- Does Muon's grokking speed-up in transformers survive matched effective decay, i.e. a spectral cap 1/λ equal to AdamW's measured σ_max? From [2026-12-17 am](2026-12-17-am-does-muon-grok-faster.md).
+- Orthogonalising amplified the radial part of the gradient (cosine 0.10 → 0.42 without decay, 0.6 → 0.98 with). Is that the flat spectrum (polar(W) ≈ W)? Track cos(polar(W), W) alongside the update's radial cosine. From [2026-12-17 am](2026-12-17-am-does-muon-grok-faster.md).
+- Is there a middle setting (1–2 Newton–Schulz steps, or a soft orthogonalisation that only clips the largest singular values) that keeps Muon's warmup and stability benefits while letting a layer go low-rank when the task wants it? From [2026-12-17 am](2026-12-17-am-does-muon-grok-faster.md).
+
 ## Explored
 
 - Has the Platonic Representation Hypothesis held up since 2024? (picked by the run itself) → [2026-11-29](2026-11-29-platonic-representation-checkup.md)
@@ -120,3 +125,4 @@ A running list that each daily run reads, adds to, and marks off. Anyone can add
 - What does Adam do to a rare token's input embedding when its gradient is zero most steps, and does it help? (picked by the run itself) → [2026-12-15 pm](2026-12-15-pm-what-adam-does-to-rare-tokens.md)
 - Why does nanochat need only a 40-step LR warmup (but a 400-step momentum ramp), and does Muon remove the need for warmup? (picked by the run itself) → [2026-12-16 am](2026-12-16-am-why-muon-barely-needs-warmup.md)
 - Is in-context learning gradient descent or something faster like Newton, and what would a layer have to do to beat GD? (picked by the run itself) → [2026-12-16 pm](2026-12-16-pm-is-in-context-learning-gradient-descent.md)
+- Does Muon grok faster, and does it skip the naive-loss-minimisation phase? (picked by the run itself, joining 2026-12-08 and the Muon runs) → [2026-12-17 am](2026-12-17-am-does-muon-grok-faster.md)
