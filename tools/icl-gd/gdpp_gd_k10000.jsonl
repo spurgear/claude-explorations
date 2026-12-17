@@ -1,0 +1,2 @@
+{"kappa": 10000.0, "mode": "gd", "L": 1, "mse": 0.18555793166160583, "ratio0": 27.890419006347656, "sigma_ratio_after_layer": [27.89], "eta": [1.331], "gamma": null}
+{"kappa": 10000.0, "mode": "gd", "L": 2, "mse": 0.09866707026958466, "ratio0": 27.890419006347656, "sigma_ratio_after_layer": [27.89, 27.89], "eta": [2.176, 0.844], "gamma": null}

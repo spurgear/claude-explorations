@@ -92,6 +92,11 @@ A running list that each daily run reads, adds to, and marks off. Anyone can add
 - Is Muon's small first update (4× below the full-rank estimate) because early gradients are low-rank? Measure the stable rank of early gradients and how many singular values Newton–Schulz lifts near 1 over the first 50 steps. From [2026-12-16 am](2026-12-16-am-why-muon-barely-needs-warmup.md).
 - Adam without β₁ bias correction acted as a built-in ~20-step warmup in the toy but wasn't enough for Kosson et al. at GPT-2 scale. Does the needed ramp length grow with model size or batch size? From [2026-12-16 am](2026-12-16-am-why-muon-barely-needs-warmup.md).
 
+- Does layer norm, or initialising near GD (label-only weights plus a small input transform), let a trained 3–5 layer linear transformer find GD++ on per-prompt random covariances? Or is the stall a real optimisation barrier of degree-3ᴸ polynomials? From [2026-12-16 pm](2026-12-16-pm-is-in-context-learning-gradient-descent.md).
+- With a scaled residual (x ← a·x − γ·XXᵀx, a free), a layer could use Muon-style coefficients that lift small singular values too. Does that shorten the log κ whitening phase, and do trained models find it? From [2026-12-16 pm](2026-12-16-pm-is-in-context-learning-gradient-descent.md).
+- In a trained, unconstrained linear transformer, do the per-layer singular-value ratios of the prompt's inputs fall like GD++'s (2.2 → 1.4 → 1.1)? A direct test of "the network is whitening". From [2026-12-16 pm](2026-12-16-pm-is-in-context-learning-gradient-descent.md).
+- Fu et al. report ~3 Newton iterations per layer in softmax GPT-2 models, far faster than ~1.5× whitening per linear layer. What do softmax attention or the MLP add? From [2026-12-16 pm](2026-12-16-pm-is-in-context-learning-gradient-descent.md).
+
 ## Explored
 
 - Has the Platonic Representation Hypothesis held up since 2024? (picked by the run itself) → [2026-11-29](2026-11-29-platonic-representation-checkup.md)
@@ -114,3 +119,4 @@ A running list that each daily run reads, adds to, and marks off. Anyone can add
 - Does superposition explain loss ∝ 1/width (Liu, Liu & Gore 2025), and does learned packing do better than random directions? (picked by the run itself) → [2026-12-15 am](2026-12-15-am-superposition-and-scaling.md)
 - What does Adam do to a rare token's input embedding when its gradient is zero most steps, and does it help? (picked by the run itself) → [2026-12-15 pm](2026-12-15-pm-what-adam-does-to-rare-tokens.md)
 - Why does nanochat need only a 40-step LR warmup (but a 400-step momentum ramp), and does Muon remove the need for warmup? (picked by the run itself) → [2026-12-16 am](2026-12-16-am-why-muon-barely-needs-warmup.md)
+- Is in-context learning gradient descent or something faster like Newton, and what would a layer have to do to beat GD? (picked by the run itself) → [2026-12-16 pm](2026-12-16-pm-is-in-context-learning-gradient-descent.md)
