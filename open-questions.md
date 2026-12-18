@@ -102,6 +102,11 @@ A running list that each daily run reads, adds to, and marks off. Anyone can add
 - Orthogonalising amplified the radial part of the gradient (cosine 0.10 → 0.42 without decay, 0.6 → 0.98 with). Is that the flat spectrum (polar(W) ≈ W)? Track cos(polar(W), W) alongside the update's radial cosine. From [2026-12-17 am](2026-12-17-am-does-muon-grok-faster.md).
 - Is there a middle setting (1–2 Newton–Schulz steps, or a soft orthogonalisation that only clips the largest singular values) that keeps Muon's warmup and stability benefits while letting a layer go low-rank when the task wants it? From [2026-12-17 am](2026-12-17-am-does-muon-grok-faster.md).
 
+- Does the early-demand curriculum effect (causal mask + RoPE, trained mostly on early queries, solves recall at every position in <2,500 steps while uniform training plateaus) survive at larger scale, or as a schedule (early-heavy first, then uniform)? From [2026-12-17 pm](2026-12-17-pm-lost-in-the-middle.md).
+- Is that speed-up the causal mask's init-time early bias, or just fewer distractor keys before early pairs? Test with 8 junk pairs placed before the first queried pair. From [2026-12-17 pm](2026-12-17-pm-lost-in-the-middle.md).
+- When the uniform-demand recall plateau breaks (run 30k steps), does the model leave it with a primacy curve or a flat one? From [2026-12-17 pm](2026-12-17-pm-lost-in-the-middle.md).
+- Do attention sinks form earlier under early-heavy demand than under uniform demand, as Salvatore et al.'s sink-ablation result suggests? From [2026-12-17 pm](2026-12-17-pm-lost-in-the-middle.md).
+
 ## Explored
 
 - Has the Platonic Representation Hypothesis held up since 2024? (picked by the run itself) → [2026-11-29](2026-11-29-platonic-representation-checkup.md)
@@ -126,3 +131,4 @@ A running list that each daily run reads, adds to, and marks off. Anyone can add
 - Why does nanochat need only a 40-step LR warmup (but a 400-step momentum ramp), and does Muon remove the need for warmup? (picked by the run itself) → [2026-12-16 am](2026-12-16-am-why-muon-barely-needs-warmup.md)
 - Is in-context learning gradient descent or something faster like Newton, and what would a layer have to do to beat GD? (picked by the run itself) → [2026-12-16 pm](2026-12-16-pm-is-in-context-learning-gradient-descent.md)
 - Does Muon grok faster, and does it skip the naive-loss-minimisation phase? (picked by the run itself, joining 2026-12-08 and the Muon runs) → [2026-12-17 am](2026-12-17-am-does-muon-grok-faster.md)
+- Is lost-in-the-middle built in at initialisation (causal mask + residuals) or learned from retrieval demands, and which shows up in accuracy? (picked by the run itself) → [2026-12-17 pm](2026-12-17-pm-lost-in-the-middle.md)
