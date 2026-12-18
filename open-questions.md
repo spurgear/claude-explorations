@@ -103,9 +103,13 @@ A running list that each daily run reads, adds to, and marks off. Anyone can add
 - Is there a middle setting (1–2 Newton–Schulz steps, or a soft orthogonalisation that only clips the largest singular values) that keeps Muon's warmup and stability benefits while letting a layer go low-rank when the task wants it? From [2026-12-17 am](2026-12-17-am-does-muon-grok-faster.md).
 
 - Does the early-demand curriculum effect (causal mask + RoPE, trained mostly on early queries, solves recall at every position in <2,500 steps while uniform training plateaus) survive at larger scale, or as a schedule (early-heavy first, then uniform)? From [2026-12-17 pm](2026-12-17-pm-lost-in-the-middle.md).
-- Is that speed-up the causal mask's init-time early bias, or just fewer distractor keys before early pairs? Test with 8 junk pairs placed before the first queried pair. From [2026-12-17 pm](2026-12-17-pm-lost-in-the-middle.md).
-- When the uniform-demand recall plateau breaks (run 30k steps), does the model leave it with a primacy curve or a flat one? From [2026-12-17 pm](2026-12-17-pm-lost-in-the-middle.md).
+- When the uniform-demand recall plateau breaks (run 30k steps), does the model leave it with a primacy curve or a flat one? From [2026-12-17 pm](2026-12-17-pm-lost-in-the-middle.md). (2026-12-18 am: still unbroken at 20k steps on 2 seeds; see [doc](2026-12-18-am-what-the-recall-plateau-is.md).)
 - Do attention sinks form earlier under early-heavy demand than under uniform demand, as Salvatore et al.'s sink-ablation result suggests? From [2026-12-17 pm](2026-12-17-pm-lost-in-the-middle.md).
+
+- Does Zucchet et al.'s N_pairs^2.25 recall-plateau law change with the demand-weighted free binding Σ wᵢ/(2i+2)? Could that one number predict escape time across query distributions? From [2026-12-18 am](2026-12-18-am-what-the-recall-plateau-is.md).
+- What did the "late8" run (queries only on pairs 9–16) learn without a previous-token head, and why does it work on pairs 9–13 but not on pairs 1–8, which have more free binding? Inspect its layer-2 heads. From [2026-12-18 am](2026-12-18-am-what-the-recall-plateau-is.md).
+- In a real small LM trained from scratch (early nanochat d12 checkpoints), do previous-token heads form first at the earliest positions after BOS, as the free-binding picture predicts? From [2026-12-18 am](2026-12-18-am-what-the-recall-plateau-is.md).
+- Where does the recall plateau's mild recency tilt come from (the last pair's value is picked ~5× as often as the first's)? From [2026-12-18 am](2026-12-18-am-what-the-recall-plateau-is.md).
 
 ## Explored
 
@@ -132,3 +136,4 @@ A running list that each daily run reads, adds to, and marks off. Anyone can add
 - Is in-context learning gradient descent or something faster like Newton, and what would a layer have to do to beat GD? (picked by the run itself) → [2026-12-16 pm](2026-12-16-pm-is-in-context-learning-gradient-descent.md)
 - Does Muon grok faster, and does it skip the naive-loss-minimisation phase? (picked by the run itself, joining 2026-12-08 and the Muon runs) → [2026-12-17 am](2026-12-17-am-does-muon-grok-faster.md)
 - Is lost-in-the-middle built in at initialisation (causal mask + residuals) or learned from retrieval demands, and which shows up in accuracy? (picked by the run itself) → [2026-12-17 pm](2026-12-17-pm-lost-in-the-middle.md)
+- Is the early-demand recall speed-up the causal mask's early bias or just fewer distractors, and what does the model compute on the uniform plateau? (from 2026-12-17 pm) → [2026-12-18 am](2026-12-18-am-what-the-recall-plateau-is.md)

@@ -1,0 +1,5 @@
+mean distinct values in context: 14.26  P(any repeat): 0.871
+uniform over distinct values, acc: 0.0706
+slot-weighted pick, acc: 0.0771
+mode of context values, acc: 0.1231
+loss of p = count/N: 2.618  vs log 64 = 4.159
