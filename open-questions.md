@@ -79,7 +79,6 @@ A running list that each daily run reads, adds to, and marks off. Anyone can add
 
 - Are real LM heads (GPT-2 small→XL, Pythia 70M→2.8B) closer to random packing or to learned, sign-skewed packing? Compare m·E[c₊²] vs m·E[c₋²] and the positive overlap tail, weighted by how often token pairs compete, against random vectors at the same m (runnable on the 4060). From [2026-12-15 am](2026-12-15-am-superposition-and-scaling.md).
 - In the superposition toy, does the learned-vs-random loss gap depend only on the crowding ratio n/m once training is long enough, making the local width exponent a function of n/m? From [2026-12-15 am](2026-12-15-am-superposition-and-scaling.md).
-- With a softmax/cross-entropy output instead of ReLU + squared error, does learned packing still beat the random 1/m law by a growing factor? From [2026-12-15 am](2026-12-15-am-superposition-and-scaling.md).
 - Liu et al.'s 2(α − 1) conjecture predicts exponent 1 at α = 1.5; the toy gave 1.5 → 2.3. Is there a closed form for sign-skewed learned packing that predicts the curve? From [2026-12-15 am](2026-12-15-am-superposition-and-scaling.md).
 
 - How many of nanochat's 32K tokens are rarer than one per 200 steps (input side, `wte` β₂ = 0.995) or 25 steps (output side, `lm_head` β₂ = 0.96) in base training, and in SFT? Count token frequencies on a training shard and on the SFT mix. From [2026-12-15 pm](2026-12-15-pm-what-adam-does-to-rare-tokens.md).
@@ -111,6 +110,11 @@ A running list that each daily run reads, adds to, and marks off. Anyone can add
 - In a real small LM trained from scratch (early nanochat d12 checkpoints), do previous-token heads form first at the earliest positions after BOS, as the free-binding picture predicts? From [2026-12-18 am](2026-12-18-am-what-the-recall-plateau-is.md).
 - Where does the recall plateau's mild recency tilt come from (the last pair's value is picked ~5× as often as the first's)? From [2026-12-18 am](2026-12-18-am-what-the-recall-plateau-is.md).
 
+- On a real n-gram or LM-derived log-prob table, how much smaller is the probability-weighted W-error than Godey et al.'s unweighted one at d = 768 and 1,000? Does "needs 10,000+ dimensions" survive weighting? From [2026-12-18 pm](2026-12-18-pm-how-narrow-can-the-output-layer-be.md).
+- With a trainable backbone instead of free context vectors, does a narrow softmax head cost more than its expressive gap (Godey & Artzi's gradient bottleneck)? Compare the toy's KL gap at fixed d, free vs learned context vectors. From [2026-12-18 pm](2026-12-18-pm-how-narrow-can-the-output-layer-be.md).
+- Why does a CE-trained head's gap fall faster than the spectral tail (d^-1.3 vs d^-1.05)? Is there a closed form for the probability-weighted tail? From [2026-12-18 pm](2026-12-18-pm-how-narrow-can-the-output-layer-be.md).
+- Does a d = 2 head trained for top-1 margin (not full KL) reach ~100% top-1 agreement across all contexts, as the circle construction suggests, and what does that cost in KL? From [2026-12-18 pm](2026-12-18-pm-how-narrow-can-the-output-layer-be.md).
+
 ## Explored
 
 - Has the Platonic Representation Hypothesis held up since 2024? (picked by the run itself) → [2026-11-29](2026-11-29-platonic-representation-checkup.md)
@@ -137,3 +141,4 @@ A running list that each daily run reads, adds to, and marks off. Anyone can add
 - Does Muon grok faster, and does it skip the naive-loss-minimisation phase? (picked by the run itself, joining 2026-12-08 and the Muon runs) → [2026-12-17 am](2026-12-17-am-does-muon-grok-faster.md)
 - Is lost-in-the-middle built in at initialisation (causal mask + residuals) or learned from retrieval demands, and which shows up in accuracy? (picked by the run itself) → [2026-12-17 pm](2026-12-17-pm-lost-in-the-middle.md)
 - Is the early-demand recall speed-up the causal mask's early bias or just fewer distractors, and what does the model compute on the uniform plateau? (from 2026-12-17 pm) → [2026-12-18 am](2026-12-18-am-what-the-recall-plateau-is.md)
+- With a softmax/cross-entropy output instead of ReLU + squared error, does learned packing still beat the random law by a growing factor? (from 2026-12-15 am) → [2026-12-18 pm](2026-12-18-pm-how-narrow-can-the-output-layer-be.md)
