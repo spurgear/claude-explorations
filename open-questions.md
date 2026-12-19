@@ -115,6 +115,12 @@ A running list that each daily run reads, adds to, and marks off. Anyone can add
 - Why does a CE-trained head's gap fall faster than the spectral tail (d^-1.3 vs d^-1.05)? Is there a closed form for the probability-weighted tail? From [2026-12-18 pm](2026-12-18-pm-how-narrow-can-the-output-layer-be.md).
 - Does a d = 2 head trained for top-1 margin (not full KL) reach ~100% top-1 agreement across all contexts, as the circle construction suggests, and what does that cost in KL? From [2026-12-18 pm](2026-12-18-pm-how-narrow-can-the-output-layer-be.md).
 
+- In a trained nanochat checkpoint, how many `lm_head` rows have ‖wᵢ − μ̄‖ below log(V)/√d (so the token can never pass 50%)? Are they rare tokens, and do they include answers to the knowledge evals the small model failed? From [2026-12-19 am](2026-12-19-am-how-much-probability-a-token-can-reach.md).
+- Does the weight-decay probability cap survive when h comes from a trained backbone instead of free context vectors (in the toy, contexts always sat on the ceiling)? From [2026-12-19 am](2026-12-19-am-how-much-probability-a-token-can-reach.md).
+- How fast does the shared mean-row direction grow under Adam vs SGD vs Adam with the mean projected out, and is it the direction real LMs' rare tokens drift along? From [2026-12-19 am](2026-12-19-am-how-much-probability-a-token-can-reach.md).
+- Would a learnable gain on the final norm, or a per-token bias, remove the cap at the same weight decay, and does it change rare-token loss? From [2026-12-19 am](2026-12-19-am-how-much-probability-a-token-can-reach.md).
+- Is there a tight closed form for a token's probability ceiling on the sphere (the Jensen bound σ(R‖wᵢ−μ̄‖ − log V) was ~2× loose for rare tokens at λ = 0.5)? From [2026-12-19 am](2026-12-19-am-how-much-probability-a-token-can-reach.md).
+
 ## Explored
 
 - Has the Platonic Representation Hypothesis held up since 2024? (picked by the run itself) → [2026-11-29](2026-11-29-platonic-representation-checkup.md)
@@ -142,3 +148,4 @@ A running list that each daily run reads, adds to, and marks off. Anyone can add
 - Is lost-in-the-middle built in at initialisation (causal mask + residuals) or learned from retrieval demands, and which shows up in accuracy? (picked by the run itself) → [2026-12-17 pm](2026-12-17-pm-lost-in-the-middle.md)
 - Is the early-demand recall speed-up the causal mask's early bias or just fewer distractors, and what does the model compute on the uniform plateau? (from 2026-12-17 pm) → [2026-12-18 am](2026-12-18-am-what-the-recall-plateau-is.md)
 - With a softmax/cross-entropy output instead of ReLU + squared error, does learned packing still beat the random law by a growing factor? (from 2026-12-15 am) → [2026-12-18 pm](2026-12-18-pm-how-narrow-can-the-output-layer-be.md)
+- With the hidden vector's length fixed (nanochat's gainless RMSNorm), how much probability can each token ever reach, and do rare tokens get capped? (from 2026-12-18 pm's stolen-probability mention) → [2026-12-19 am](2026-12-19-am-how-much-probability-a-token-can-reach.md)
