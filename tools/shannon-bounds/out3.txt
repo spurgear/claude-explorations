@@ -1,0 +1,8 @@
+order 3 tau 0.5: true 1.381 lower 0.915 upper 1.762 position 0.55
+order 4 tau 0.6: true 1.235 lower 0.840 upper 1.666 position 0.48
+order 6 tau 0.6: true 0.844 lower 0.587 upper 1.280 position 0.37
+order 6 tau 0.8: true 1.035 lower 0.712 upper 1.492 position 0.41
+
+full sample (50k): true 1.015 lower 0.690 upper 1.442
+100-guess samples: upper mean 1.328 [5%,95%] [1.000,1.662]; lower mean 0.686 [0.474,0.912]
+share of 100-guess samples with upper < true: 0.060; lower > true: 0.009

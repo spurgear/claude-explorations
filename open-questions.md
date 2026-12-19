@@ -121,6 +121,12 @@ A running list that each daily run reads, adds to, and marks off. Anyone can add
 - Would a learnable gain on the final norm, or a per-token bias, remove the cap at the same weight decay, and does it change rare-token loss? From [2026-12-19 am](2026-12-19-am-how-much-probability-a-token-can-reach.md).
 - Is there a tight closed form for a token's probability ceiling on the sphere (the Jensen bound σ(R‖wᵢ−μ̄‖ − log V) was ~2× loose for rare tokens at λ = 0.5)? From [2026-12-19 am](2026-12-19-am-how-much-probability-a-token-can-reach.md).
 
+- Where does the truth sit inside Shannon's interval for a modern LM as the guesser? Run the guessing game with a small LM at character level on text8 and compare its two Shannon bounds with its own cross-entropy. From [2026-12-19 pm](2026-12-19-pm-how-close-to-the-entropy-of-english.md).
+- How much of LLMs' 0.66–0.71 bits per character on Wikipedia (text8, enwik9) is memory? Compare against Wikipedia articles written after the model's training cutoff. From [2026-12-19 pm](2026-12-19-pm-how-close-to-the-entropy-of-english.md).
+- What is Chinchilla's bytes per token (MassiveText, SentencePiece 32k), so E = 1.69 nats/token converts to bits per byte properly? Is the scaling-law floor really near 0.6? From [2026-12-19 pm](2026-12-19-pm-how-close-to-the-entropy-of-english.md).
+- Does nanochat's val_bpb against training tokens follow Dębowski's form (excess loss ∝ data^−γ with γ ≤ 0.2), and what floor does a three-parameter fit give across leaderboard runs? From [2026-12-19 pm](2026-12-19-pm-how-close-to-the-entropy-of-english.md).
+- Is "truth at ~40% of Shannon's interval" a property of language's predictions or of the Markov sources used? Try sources with long-range structure (e.g. occasional copying of earlier passages). From [2026-12-19 pm](2026-12-19-pm-how-close-to-the-entropy-of-english.md).
+
 ## Explored
 
 - Has the Platonic Representation Hypothesis held up since 2024? (picked by the run itself) → [2026-11-29](2026-11-29-platonic-representation-checkup.md)
@@ -149,3 +155,4 @@ A running list that each daily run reads, adds to, and marks off. Anyone can add
 - Is the early-demand recall speed-up the causal mask's early bias or just fewer distractors, and what does the model compute on the uniform plateau? (from 2026-12-17 pm) → [2026-12-18 am](2026-12-18-am-what-the-recall-plateau-is.md)
 - With a softmax/cross-entropy output instead of ReLU + squared error, does learned packing still beat the random law by a growing factor? (from 2026-12-15 am) → [2026-12-18 pm](2026-12-18-pm-how-narrow-can-the-output-layer-be.md)
 - With the hidden vector's length fixed (nanochat's gainless RMSNorm), how much probability can each token ever reach, and do rare tokens get capped? (from 2026-12-18 pm's stolen-probability mention) → [2026-12-19 am](2026-12-19-am-how-much-probability-a-token-can-reach.md)
+- How close are LMs to the entropy of English, and how far can Shannon's 0.6–1.3 bounds be trusted? (picked by the run itself) → [2026-12-19 pm](2026-12-19-pm-how-close-to-the-entropy-of-english.md)

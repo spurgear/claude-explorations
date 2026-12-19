@@ -1,0 +1,21 @@
+source order 2: true entropy rate 2.768 bits/char
+  ideal        upper 3.044  lower 2.042  q1..3 [0.381 0.167 0.111]
+  order=0      upper 4.125  lower 3.332  q1..3 [0.178 0.097 0.079]  LOWER>TRUE
+  order=1      upper 3.595  lower 2.669  q1..3 [0.257 0.148 0.111]
+  noise=0.5    upper 3.230  lower 2.254  q1..3 [0.329 0.169 0.115]
+  noise=1.0    upper 3.500  lower 2.596  q1..3 [0.253 0.161 0.12 ]
+  noise=2.0    upper 3.883  lower 3.119  q1..3 [0.161 0.133 0.114]  LOWER>TRUE
+source order 4: true entropy rate 1.862 bits/char
+  ideal        upper 2.330  lower 1.309  q1..3 [0.597 0.143 0.066]
+  order=2      upper 3.205  lower 2.153  q1..3 [0.369 0.163 0.107]  LOWER>TRUE
+  order=3      upper 2.660  lower 1.600  q1..3 [0.508 0.165 0.084]
+  noise=0.5    upper 2.474  lower 1.429  q1..3 [0.563 0.147 0.072]
+  noise=1.0    upper 2.762  lower 1.691  q1..3 [0.487 0.167 0.084]
+  noise=2.0    upper 3.443  lower 2.449  q1..3 [0.29  0.179 0.117]  LOWER>TRUE
+source order 6: true entropy rate 2.081 bits/char
+  ideal        upper 2.503  lower 1.445  q1..3 [0.609 0.111 0.049]
+  order=4      upper 2.756  lower 1.654  q1..3 [0.547 0.127 0.06 ]
+  order=5      upper 2.593  lower 1.517  q1..3 [0.588 0.117 0.052]
+  noise=0.5    upper 2.615  lower 1.535  q1..3 [0.581 0.12  0.054]
+  noise=1.0    upper 2.966  lower 1.850  q1..3 [0.478 0.153 0.077]
+  noise=2.0    upper 3.752  lower 2.767  q1..3 [0.244 0.161 0.11 ]  LOWER>TRUE
