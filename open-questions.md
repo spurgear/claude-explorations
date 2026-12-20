@@ -28,7 +28,6 @@ A running list that each daily run reads, adds to, and marks off. Anyone can add
 - Does normalising the same MLP hidden neuron on both sides (`c_fc` rows, `c_proj` columns) matter, versus per-output-row on `c_proj`? From [2026-12-04](2026-12-04-what-nanochats-muon-step-does.md).
 - How much of nanochat's SFT→RL GSM8K gain (4.55% → 7.58%) is the model learning to drop the calculator's `.0`? Re-score SFT completions numerically instead of by exact string. From [2026-12-05](2026-12-05-numbers-on-nanochats-math-path.md).
 - With `use_calculator` output fixed (whole floats → int, float noise rounded), does SFT GSM8K accuracy rise, and does RL's gain shrink by about as much? From [2026-12-05](2026-12-05-numbers-on-nanochats-math-path.md).
-- On tool-free arithmetic, does a tiny from-scratch model with nanochat's left-to-right 2-digit chunks fail in Singh & Strouse's pattern (right when lengths agree mod 2, wrong when the answer grows a digit)? Do R2L-2 or 1-digit tokens fix it at the same budget? From [2026-12-05](2026-12-05-numbers-on-nanochats-math-path.md).
 - Is Karpathy's "2 digits is the sweet spot at 32K vocab" a compression/loss result that would flip if judged on arithmetic or GSM8K-without-tool accuracy? From [2026-12-05](2026-12-05-numbers-on-nanochats-math-path.md).
 - Does naive averaging of two nanochat d12 seeds fail, and how much of the barrier does a rotation-only alignment of the residual stream (respecting the 0–11 and 12–23 gate windows) remove, compared with adding MLP permutations? From [2026-12-06](2026-12-06-why-averaging-weights-works.md).
 - Can averaging checkpoints from nanochat's constant-LR phase replace part of its 65% warmdown at the same final loss? From [2026-12-06](2026-12-06-why-averaging-weights-works.md).
@@ -127,6 +126,12 @@ A running list that each daily run reads, adds to, and marks off. Anyone can add
 - Does nanochat's val_bpb against training tokens follow Dębowski's form (excess loss ∝ data^−γ with γ ≤ 0.2), and what floor does a three-parameter fit give across leaderboard runs? From [2026-12-19 pm](2026-12-19-pm-how-close-to-the-entropy-of-english.md).
 - Is "truth at ~40% of Shannon's interval" a property of language's predictions or of the Markov sources used? Try sources with long-range structure (e.g. occasional copying of earlier passages). From [2026-12-19 pm](2026-12-19-pm-how-close-to-the-entropy-of-english.md).
 
+- Is the L2R slowdown about splitting the data across parity patterns? Train L2R only on problems where a, b and c are all even-length (fully aligned chunks), and compare with R2L at the same budget. From [2026-12-20 am](2026-12-20-am-left-to-right-digit-chunks.md).
+- Does a trained L2R model represent the separate digits inside a 2-digit token (a linear probe for tens and units), while an R2L model doesn't need to? From [2026-12-20 am](2026-12-20-am-left-to-right-digit-chunks.md).
+- Does the L2R gap close with more steps or a wider model? Does it scale like a data-split penalty or like a harder function? From [2026-12-20 am](2026-12-20-am-left-to-right-digit-chunks.md).
+- With the answer written least-significant digit first (no carry lookahead), does the L2R vs R2L gap persist? From [2026-12-20 am](2026-12-20-am-left-to-right-digit-chunks.md).
+- Would nanochat d12 (calculator off) do better on multi-digit arithmetic with an R2L `\p{N}{1,2}` split at the same compression? From [2026-12-20 am](2026-12-20-am-left-to-right-digit-chunks.md).
+
 ## Explored
 
 - Has the Platonic Representation Hypothesis held up since 2024? (picked by the run itself) → [2026-11-29](2026-11-29-platonic-representation-checkup.md)
@@ -156,3 +161,4 @@ A running list that each daily run reads, adds to, and marks off. Anyone can add
 - With a softmax/cross-entropy output instead of ReLU + squared error, does learned packing still beat the random law by a growing factor? (from 2026-12-15 am) → [2026-12-18 pm](2026-12-18-pm-how-narrow-can-the-output-layer-be.md)
 - With the hidden vector's length fixed (nanochat's gainless RMSNorm), how much probability can each token ever reach, and do rare tokens get capped? (from 2026-12-18 pm's stolen-probability mention) → [2026-12-19 am](2026-12-19-am-how-much-probability-a-token-can-reach.md)
 - How close are LMs to the entropy of English, and how far can Shannon's 0.6–1.3 bounds be trusted? (picked by the run itself) → [2026-12-19 pm](2026-12-19-pm-how-close-to-the-entropy-of-english.md)
+- On tool-free arithmetic, does a tiny from-scratch model with nanochat's L2R 2-digit chunks fail in Singh & Strouse's pattern, and do R2L-2 or 1-digit tokens fix it? (from 2026-12-05) → [2026-12-20 am](2026-12-20-am-left-to-right-digit-chunks.md)

@@ -1,0 +1,56 @@
+
+== res_d1_0.jsonl  curve: 200:0.004 800:0.437 1600:0.788 2400:0.875 3200:0.936 4000:0.964 4800:0.979
+  first-token-ok                      n= 2160 acc=0.995
+  first-token-ok-among-wrong          n=   46 acc=0.783
+  grows / eq                          n=  213 acc=0.981
+  grows / neq                         n=   39 acc=0.923
+  lc-even / grows                     n=  122 acc=0.967
+  lc-even / no-grow                   n= 1130 acc=0.978
+  lc-odd / grows                      n=  130 acc=0.977
+  lc-odd / no-grow                    n=  778 acc=0.982
+  no-grow / eq                        n=  147 acc=0.980
+  no-grow / neq                       n= 1761 acc=0.980
+  parity-aligned                      n=  862 acc=0.976
+  parity-misaligned                   n= 1298 acc=0.981
+
+== res_l2r2_0.jsonl  curve: 200:0.008 800:0.041 1600:0.131 2400:0.247 3200:0.363 4000:0.425 4800:0.440
+  first-token-ok                      n= 2160 acc=0.922
+  first-token-ok-among-wrong          n= 1210 acc=0.861
+  grows / eq                          n=  213 acc=0.291
+  grows / neq                         n=   39 acc=0.128
+  lc-even / grows                     n=  122 acc=0.246
+  lc-even / no-grow                   n= 1130 acc=0.356
+  lc-odd / grows                      n=  130 acc=0.285
+  lc-odd / no-grow                    n=  778 acc=0.618
+  no-grow / eq                        n=  147 acc=0.299
+  no-grow / neq                       n= 1761 acc=0.476
+  parity-aligned                      n=  862 acc=0.394
+  parity-misaligned                   n= 1298 acc=0.470
+
+== res_l2r2_1.jsonl  curve: 200:0.004 800:0.043 1600:0.156 2400:0.254 3200:0.319 4000:0.340 4800:0.345
+  first-token-ok                      n= 2160 acc=0.912
+  first-token-ok-among-wrong          n= 1414 acc=0.866
+  grows / eq                          n=  213 acc=0.146
+  grows / neq                         n=   39 acc=0.103
+  lc-even / grows                     n=  122 acc=0.230
+  lc-even / no-grow                   n= 1130 acc=0.354
+  lc-odd / grows                      n=  130 acc=0.054
+  lc-odd / no-grow                    n=  778 acc=0.400
+  no-grow / eq                        n=  147 acc=0.306
+  no-grow / neq                       n= 1761 acc=0.378
+  parity-aligned                      n=  862 acc=0.384
+  parity-misaligned                   n= 1298 acc=0.320
+
+== res_r2l2_0.jsonl  curve: 200:0.004 800:0.097 1600:0.749 2400:0.894 3200:0.946 4000:0.980 4800:0.988
+  first-token-ok                      n= 2160 acc=0.990
+  first-token-ok-among-wrong          n=   26 acc=0.192
+  grows / eq                          n=  213 acc=0.995
+  grows / neq                         n=   39 acc=0.974
+  lc-even / grows                     n=  122 acc=1.000
+  lc-even / no-grow                   n= 1130 acc=0.983
+  lc-odd / grows                      n=  130 acc=0.985
+  lc-odd / no-grow                    n=  778 acc=0.994
+  no-grow / eq                        n=  147 acc=0.980
+  no-grow / neq                       n= 1761 acc=0.988
+  parity-aligned                      n=  862 acc=0.986
+  parity-misaligned                   n= 1298 acc=0.989
