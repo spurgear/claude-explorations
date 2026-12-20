@@ -1,0 +1,14 @@
+g=1 8 0
+g=1.44 8 0
+g=2 8 0
+g=4 8 0
+learned 8 0
+ssmax 8 0
+noqk 8 0
+g=1.44 8 1
+learned 8 1
+noqk 8 1
+g=1 32 0
+g=1.44 32 0
+learned 32 0
+noqk 32 0

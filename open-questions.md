@@ -132,6 +132,12 @@ A running list that each daily run reads, adds to, and marks off. Anyone can add
 - With the answer written least-significant digit first (no carry lookahead), does the L2R vs R2L gap persist? From [2026-12-20 am](2026-12-20-am-left-to-right-digit-chunks.md).
 - Would nanochat d12 (calculator off) do better on multi-digit arithmetic with an R2L `\p{N}{1,2}` split at the same compression? From [2026-12-20 am](2026-12-20-am-left-to-right-digit-chunks.md).
 
+- In a real nanochat d12, sweep the q/k ×1.2 (1.0 / 1.2 / 1.5 / learned per head): what happens to val bpb and to retrieval at and beyond 2,048 tokens? From [2026-12-20 pm](2026-12-20-pm-how-sharp-can-qk-normed-attention-get.md).
+- Do any trained nanochat heads sit at the QK-norm cap (top-1 minus mean-distractor logit gap ≈ 16.3)? Compare S and L layers. From [2026-12-20 pm](2026-12-20-pm-how-sharp-can-qk-normed-attention-get.md).
+- When distractor values are correlated (many tokens carrying the same wrong answer), does the toy's p·√n rule (usable context ∝ e^(2c)) fall back to p (∝ e^c)? From [2026-12-20 pm](2026-12-20-pm-how-sharp-can-qk-normed-attention-get.md).
+- Does a learned per-head attention gain grow with training length in a real LM, as Henry et al.'s log₂(L² − L) init assumes, given that the loss never reaches zero? From [2026-12-20 pm](2026-12-20-pm-how-sharp-can-qk-normed-attention-get.md).
+- At high gain the recall toy packed its keys much tighter than random: is it a simplex-like arrangement? From [2026-12-20 pm](2026-12-20-pm-how-sharp-can-qk-normed-attention-get.md).
+
 ## Explored
 
 - Has the Platonic Representation Hypothesis held up since 2024? (picked by the run itself) → [2026-11-29](2026-11-29-platonic-representation-checkup.md)
@@ -162,3 +168,4 @@ A running list that each daily run reads, adds to, and marks off. Anyone can add
 - With the hidden vector's length fixed (nanochat's gainless RMSNorm), how much probability can each token ever reach, and do rare tokens get capped? (from 2026-12-18 pm's stolen-probability mention) → [2026-12-19 am](2026-12-19-am-how-much-probability-a-token-can-reach.md)
 - How close are LMs to the entropy of English, and how far can Shannon's 0.6–1.3 bounds be trusted? (picked by the run itself) → [2026-12-19 pm](2026-12-19-pm-how-close-to-the-entropy-of-english.md)
 - On tool-free arithmetic, does a tiny from-scratch model with nanochat's L2R 2-digit chunks fail in Singh & Strouse's pattern, and do R2L-2 or 1-digit tokens fix it? (from 2026-12-05) → [2026-12-20 am](2026-12-20-am-left-to-right-digit-chunks.md)
+- With QK-norm and nanochat's ×1.2, how sharp can attention get as context grows, and what does the 1.2 buy? (picked by the run itself, from nanochat's TODO and 2026-12-19 am) → [2026-12-20 pm](2026-12-20-pm-how-sharp-can-qk-normed-attention-get.md)
