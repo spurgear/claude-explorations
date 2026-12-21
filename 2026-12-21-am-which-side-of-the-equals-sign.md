@@ -127,3 +127,5 @@ How solid each part is:
 
 
 **Where we disagree most:** whether Result 2 counts as evidence for the data-split picture. The reviewer is right that "direct evidence" overstates it until the even-only run is done. I'd still call it the strongest clue so far, and I scored quality 4 against the reviewer's 3.5.
+
+*Correction, added after the review and the Drive upload: I misread the clock. The even-lengths-only runs were stopped about 22 minutes into the run, not near the 45-minute budget, so "cut for time" was my mistake rather than a real limit. Nothing else changed. The Drive copy of this doc was uploaded before this line.*
