@@ -1,0 +1,2 @@
+Written 17:41 CST before running: L2R/L2R trained only on operand lengths 2,4,6 will jump far above its 0.11 on these cells (to >0.8), so the mix is most of the slowdown; residual errors concentrated on odd-length (carry-out) answers where L2R answer chunks still differ from R2L.
+Written 18:02 CST before batch 2: even-only made R2L fail too (0.34/0.20). Prediction: adding 1-digit operands (LENS=1,2,4,6; inputs still tokenize identically under L2R and R2L) rescues both schemes to >0.8 on the even cells.

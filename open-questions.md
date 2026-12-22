@@ -138,11 +138,16 @@ A running list that each daily run reads, adds to, and marks off. Anyone can add
 - Does a learned per-head attention gain grow with training length in a real LM, as Henry et al.'s log₂(L² − L) init assumes, given that the loss never reaches zero? From [2026-12-20 pm](2026-12-20-pm-how-sharp-can-qk-normed-attention-get.md).
 - At high gain the recall toy packed its keys much tighter than random: is it a simplex-like arrangement? From [2026-12-20 pm](2026-12-20-pm-how-sharp-can-qk-normed-attention-get.md).
 
-- Trained only on even operand lengths (inputs tokenize identically under L2R and R2L), does L2R/L2R catch up with R2L/R2L? If so, the slowdown is the parity mix, not misalignment itself. (Started 2026-12-21 am, cut for time.) From [2026-12-21 am](2026-12-21-am-which-side-of-the-equals-sign.md).
 - Does training L2R first on one parity pattern, then adding others (a curriculum), avoid piecemeal learning, or does each new pattern interfere with the old ones? From [2026-12-21 am](2026-12-21-am-which-side-of-the-equals-sign.md).
 - In crossed and L2R models, do the solved parity patterns use separate circuits? Ablate heads and see whether one pattern's accuracy drops alone. From [2026-12-21 am](2026-12-21-am-which-side-of-the-equals-sign.md).
 - Does Baeumel's "output decides" come back for chunk alignment if the answer is written least-significant first? From [2026-12-21 am](2026-12-21-am-which-side-of-the-equals-sign.md).
 - What decides which parity pattern a seed learns first: its share of the training data, or how many digits the regrouping routine must move? From [2026-12-21 am](2026-12-21-am-which-side-of-the-equals-sign.md).
+
+- Drop every odd-length-answer problem from L2R's 1, 2, 4, 6 training: does it then match R2L on even-answer problems? Separates interference from plain slowness. From [2026-12-21 pm](2026-12-21-pm-what-the-short-problems-teach.md).
+- How small a share of 1-digit operands is enough scaffold for R2L on even lengths (0% / 5% / 15% / 44%)? And does adding length 3 instead of 1 rescue it just as well (is it "short" or "one token")? From [2026-12-21 pm](2026-12-21-pm-what-the-short-problems-teach.md).
+- Does the 1-digit scaffold work as a curriculum (easy problems first, then removed), or must they stay in the mix? From [2026-12-21 pm](2026-12-21-pm-what-the-short-problems-teach.md).
+- Would R2L trained even-only (no 1-digit operands) learn without the scaffold if the answer were written least-significant digit first? From [2026-12-21 pm](2026-12-21-pm-what-the-short-problems-teach.md).
+- In nanochat d12 with the calculator off, are arithmetic errors concentrated on carry-out answers (answer longer than both operands)? From [2026-12-21 pm](2026-12-21-pm-what-the-short-problems-teach.md).
 
 ## Explored
 
@@ -176,3 +181,4 @@ A running list that each daily run reads, adds to, and marks off. Anyone can add
 - On tool-free arithmetic, does a tiny from-scratch model with nanochat's L2R 2-digit chunks fail in Singh & Strouse's pattern, and do R2L-2 or 1-digit tokens fix it? (from 2026-12-05) → [2026-12-20 am](2026-12-20-am-left-to-right-digit-chunks.md)
 - With QK-norm and nanochat's ×1.2, how sharp can attention get as context grows, and what does the 1.2 buy? (picked by the run itself, from nanochat's TODO and 2026-12-19 am) → [2026-12-20 pm](2026-12-20-pm-how-sharp-can-qk-normed-attention-get.md)
 - Is the L2R digit-chunk damage on the input side or the answer side? (from 2026-12-20 am) → [2026-12-21 am](2026-12-21-am-which-side-of-the-equals-sign.md)
+- Trained only on even operand lengths, does L2R catch up with R2L? (from 2026-12-21 am) → [2026-12-21 pm](2026-12-21-pm-what-the-short-problems-teach.md): no, and R2L collapses too; 1-digit operands are what both need

@@ -1,0 +1,88 @@
+
+== res_eo_l2r2_0.jsonl  curve(all 36 cells): 200:0.002 800:0.004 1600:0.012 2400:0.019 3200:0.031 4000:0.047 4800:0.056
+  even-cells                                    n=  540 acc=0.226
+  even-cells/answer-even                        n=  429 acc=0.247
+  even-cells/answer-odd                         n=  111 acc=0.144
+  even-cells/first-token-ok-among-wrong         n=  418 acc=0.880
+  other-cells(OOD if trained even-only)         n= 1620 acc=0.000
+        lb=2  lb=4  lb=6
+la=2    0.42  0.37  0.25
+la=4    0.45  0.03  0.15
+la=6    0.37  0.00  0.00
+
+== res_eo_l2r2_1.jsonl  curve(all 36 cells): 200:0.001 800:0.003 1600:0.012 2400:0.015 3200:0.021 4000:0.037 4800:0.048
+  even-cells                                    n=  540 acc=0.193
+  even-cells/answer-even                        n=  429 acc=0.235
+  even-cells/answer-odd                         n=  111 acc=0.027
+  even-cells/first-token-ok-among-wrong         n=  436 acc=0.883
+  other-cells(OOD if trained even-only)         n= 1620 acc=0.000
+        lb=2  lb=4  lb=6
+la=2    0.22  0.32  0.37
+la=4    0.33  0.03  0.12
+la=6    0.33  0.02  0.00
+
+== res_eo_r2l2_0.jsonl  curve(all 36 cells): 200:0.000 800:0.004 1600:0.015 2400:0.024 3200:0.029 4000:0.061 4800:0.085
+  even-cells                                    n=  540 acc=0.339
+  even-cells/answer-even                        n=  429 acc=0.366
+  even-cells/answer-odd                         n=  111 acc=0.234
+  even-cells/first-token-ok-among-wrong         n=  357 acc=0.885
+  other-cells(OOD if trained even-only)         n= 1620 acc=0.000
+        lb=2  lb=4  lb=6
+la=2    0.47  0.58  0.45
+la=4    0.62  0.15  0.17
+la=6    0.37  0.25  0.00
+
+== res_eo_r2l2_1.jsonl  curve(all 36 cells): 200:0.000 800:0.003 1600:0.010 2400:0.012 3200:0.025 4000:0.037 4800:0.050
+  even-cells                                    n=  540 acc=0.198
+  even-cells/answer-even                        n=  429 acc=0.210
+  even-cells/answer-odd                         n=  111 acc=0.153
+  even-cells/first-token-ok-among-wrong         n=  433 acc=0.894
+  other-cells(OOD if trained even-only)         n= 1620 acc=0.000
+        lb=2  lb=4  lb=6
+la=2    0.45  0.15  0.27
+la=4    0.48  0.05  0.05
+la=6    0.27  0.05  0.02
+
+== res_e1_l2r2_0.jsonl  curve(all 36 cells): 200:0.010 800:0.086 1600:0.168 2400:0.216 3200:0.234 4000:0.274 4800:0.302
+  even-cells                                    n=  540 acc=0.407
+  even-cells/answer-even                        n=  429 acc=0.499
+  even-cells/answer-odd                         n=  111 acc=0.054
+  even-cells/first-token-ok-among-wrong         n=  320 acc=0.831
+  other-cells(OOD if trained even-only)         n= 1620 acc=0.267
+        lb=2  lb=4  lb=6
+la=2    0.37  0.60  0.68
+la=4    0.75  0.05  0.23
+la=6    0.72  0.25  0.02
+
+== res_e1_l2r2_1.jsonl  curve(all 36 cells): 200:0.008 800:0.092 1600:0.197 2400:0.319 3200:0.342 4000:0.363 4800:0.365
+  even-cells                                    n=  540 acc=0.678
+  even-cells/answer-even                        n=  429 acc=0.765
+  even-cells/answer-odd                         n=  111 acc=0.342
+  even-cells/first-token-ok-among-wrong         n=  174 acc=0.891
+  other-cells(OOD if trained even-only)         n= 1620 acc=0.260
+        lb=2  lb=4  lb=6
+la=2    0.98  1.00  1.00
+la=4    1.00  0.28  0.67
+la=6    1.00  0.00  0.17
+
+== res_e1_r2l2_0.jsonl  curve(all 36 cells): 200:0.013 800:0.093 1600:0.331 2400:0.353 3200:0.378 4000:0.402 4800:0.426
+  even-cells                                    n=  540 acc=0.906
+  even-cells/answer-even                        n=  429 acc=0.972
+  even-cells/answer-odd                         n=  111 acc=0.649
+  even-cells/first-token-ok-among-wrong         n=   51 acc=0.922
+  other-cells(OOD if trained even-only)         n= 1620 acc=0.266
+        lb=2  lb=4  lb=6
+la=2    1.00  1.00  1.00
+la=4    1.00  0.97  0.97
+la=6    0.98  0.88  0.35
+
+== res_e1_r2l2_1.jsonl  curve(all 36 cells): 200:0.009 800:0.091 1600:0.254 2400:0.350 3200:0.411 4000:0.434 4800:0.439
+  even-cells                                    n=  540 acc=0.978
+  even-cells/answer-even                        n=  429 acc=0.977
+  even-cells/answer-odd                         n=  111 acc=0.982
+  even-cells/first-token-ok-among-wrong         n=   12 acc=0.417
+  other-cells(OOD if trained even-only)         n= 1620 acc=0.260
+        lb=2  lb=4  lb=6
+la=2    1.00  1.00  1.00
+la=4    1.00  0.95  0.97
+la=6    1.00  0.97  0.92
