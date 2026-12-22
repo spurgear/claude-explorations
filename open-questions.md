@@ -149,6 +149,12 @@ A running list that each daily run reads, adds to, and marks off. Anyone can add
 - Would R2L trained even-only (no 1-digit operands) learn without the scaffold if the answer were written least-significant digit first? From [2026-12-21 pm](2026-12-21-pm-what-the-short-problems-teach.md).
 - In nanochat d12 with the calculator off, are arithmetic errors concentrated on carry-out answers (answer longer than both operands)? From [2026-12-21 pm](2026-12-21-pm-what-the-short-problems-teach.md).
 
+- With add-δ smoothing (mutation toward uniform) in the unigram collapse toy, does "absent" become "probability below ε" with the same λ and ln(1/a) dependence? Where is the smoothed LM's mutation–drift threshold (the 4Nμ = 1 analogue)? From [2026-12-22 am](2026-12-22-am-model-collapse-is-genetic-drift.md).
+- When a real small LM is fine-tuned on its own samples for a few generations, does per-token survival follow the critical-branching curve 1 − f_t(0)^k, where k is the token's training count? (A bigram or tiny-transformer version of the toy.) From [2026-12-22 am](2026-12-22-am-model-collapse-is-genetic-drift.md).
+- Is there a closed form for the self-reinforcing selection fixed point (temperature T < 1, fresh real share a, Zipf p̄)? The linearised ε·(s − H) vs a rule fails at small a because the entropy shrinks as the tail goes. From [2026-12-22 am](2026-12-22-am-model-collapse-is-genetic-drift.md).
+- Is there an optimal synthetic share at a fixed amount of fresh real data per generation? Adding synthetic data reduced absence in the toy (S(a) ≥ 1), but where does that flip once compute or model bias count? From [2026-12-22 am](2026-12-22-am-model-collapse-is-genetic-drift.md).
+- Does a small accumulated real buffer keep the tail when the synthetic data is top-p sampled, or does selection still win? From [2026-12-22 am](2026-12-22-am-model-collapse-is-genetic-drift.md).
+
 ## Explored
 
 - Has the Platonic Representation Hypothesis held up since 2024? (picked by the run itself) → [2026-11-29](2026-11-29-platonic-representation-checkup.md)
@@ -182,3 +188,4 @@ A running list that each daily run reads, adds to, and marks off. Anyone can add
 - With QK-norm and nanochat's ×1.2, how sharp can attention get as context grows, and what does the 1.2 buy? (picked by the run itself, from nanochat's TODO and 2026-12-19 am) → [2026-12-20 pm](2026-12-20-pm-how-sharp-can-qk-normed-attention-get.md)
 - Is the L2R digit-chunk damage on the input side or the answer side? (from 2026-12-20 am) → [2026-12-21 am](2026-12-21-am-which-side-of-the-equals-sign.md)
 - Trained only on even operand lengths, does L2R catch up with R2L? (from 2026-12-21 am) → [2026-12-21 pm](2026-12-21-pm-what-the-short-problems-teach.md): no, and R2L collapses too; 1-digit operands are what both need
+- Is model collapse just Wright–Fisher genetic drift, and do population-genetics formulas predict it per token? (picked by the run itself) → [2026-12-22 am](2026-12-22-am-model-collapse-is-genetic-drift.md)

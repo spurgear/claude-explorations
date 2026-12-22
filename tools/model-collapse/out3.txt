@@ -1,0 +1,20 @@
+a=0.01: sum_j(1-phi^j)=8.13 (2 ln(1/a)=9.21); real-prob mass missing from model (avg) = 0.224
+   lam in [0.02,0.05) n= 733: absent obs 0.782  exact 0.782  a^(2lam) 0.757  median p/pbar 0.00
+   lam in [0.05,0.1) n= 245: absent obs 0.567  exact 0.573  a^(2lam) 0.533  median p/pbar 0.00
+   lam in [0.1,0.2) n= 122: absent obs 0.338  exact 0.332  a^(2lam) 0.288  median p/pbar 0.19
+   lam in [0.2,0.4) n=  61: absent obs 0.122  exact 0.116  a^(2lam) 0.088  median p/pbar 0.44
+   lam in [0.4,0.8) n=  31: absent obs 0.015  exact 0.016  a^(2lam) 0.009  median p/pbar 0.74
+   lam in [0.8,1.6) n=  15: absent obs 0.000  exact 0.000  a^(2lam) 0.000  median p/pbar 0.88
+   lam in [1.6,3.2) n=   8: absent obs 0.000  exact 0.000  a^(2lam) 0.000  median p/pbar 0.85
+a=0.05: sum_j(1-phi^j)=5.16 (2 ln(1/a)=5.99); real-prob mass missing from model (avg) = 0.106
+   lam in [0.05,0.1) n= 778: absent obs 0.670  exact 0.672  a^(2lam) 0.630  median p/pbar 0.00
+   lam in [0.1,0.2) n= 611: absent obs 0.493  exact 0.494  a^(2lam) 0.442  median p/pbar 0.26
+   lam in [0.2,0.4) n= 306: absent obs 0.248  exact 0.249  a^(2lam) 0.200  median p/pbar 0.48
+   lam in [0.4,0.8) n= 153: absent obs 0.067  exact 0.066  a^(2lam) 0.044  median p/pbar 0.72
+   lam in [0.8,1.6) n=  76: absent obs 0.005  exact 0.005  a^(2lam) 0.003  median p/pbar 0.86
+   lam in [1.6,3.2) n=  38: absent obs 0.000  exact 0.000  a^(2lam) 0.000  median p/pbar 0.91
+a=0.2: sum_j(1-phi^j)=2.94 (2 ln(1/a)=3.22); real-prob mass missing from model (avg) = 0.044
+   lam in [0.2,0.4) n= 778: absent obs 0.406  exact 0.406  a^(2lam) 0.373  median p/pbar 0.62
+   lam in [0.4,0.8) n= 611: absent obs 0.207  exact 0.206  a^(2lam) 0.178  median p/pbar 0.75
+   lam in [0.8,1.6) n= 306: absent obs 0.047  exact 0.046  a^(2lam) 0.035  median p/pbar 0.87
+   lam in [1.6,3.2) n= 153: absent obs 0.003  exact 0.003  a^(2lam) 0.002  median p/pbar 0.93

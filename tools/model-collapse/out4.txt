@@ -1,0 +1,6 @@
+real tail mass (ranks 201-2000) = 0.281
+T=1.0 top-p=None: tail mass sim 0.280  N=inf fixed point 0.281  (a*real tail 0.014); real mass absent 0.106  pred T=1 0.106  pred no-memory 0.279
+T=0.9 top-p=None: tail mass sim 0.022  N=inf fixed point 0.020  (a*real tail 0.014); real mass absent 0.236  pred T=1 0.106  pred no-memory 0.279
+T=0.7 top-p=None: tail mass sim 0.014  N=inf fixed point 0.014  (a*real tail 0.014); real mass absent 0.276  pred T=1 0.106  pred no-memory 0.279
+T=1.0 top-p=0.95: tail mass sim 0.014  N=inf fixed point 0.014  (a*real tail 0.014); real mass absent 0.279  pred T=1 0.106  pred no-memory 0.279
+T=1.0 top-p=0.8: tail mass sim 0.014  N=inf fixed point 0.014  (a*real tail 0.014); real mass absent 0.279  pred T=1 0.106  pred no-memory 0.279

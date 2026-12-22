@@ -1,0 +1,9 @@
+replace [(1, 1571, 0.118, 0.0838), (10, 810, 0.247, 0.0759), (50, 325, 0.395, 0.0779), (100, 197, 0.466, 0.0756), (200, 104, 0.559, 0.0907), (400, 57, 0.637, 0.12)]
+  N*p in [0.5,1): n=0 lost_by_400=0 mean_loss_gen=nan kimura=nan
+  N*p in [1,2): n=778 lost_by_400=769 mean_loss_gen=9.9 kimura=29.3
+  N*p in [2,4): n=611 lost_by_400=604 mean_loss_gen=17.9 kimura=49.2
+  N*p in [4,8): n=306 lost_by_400=299 mean_loss_gen=30.7 kimura=90.7
+  N*p in [8,16): n=153 lost_by_400=149 mean_loss_gen=54.9 kimura=166.1
+  N*p in [16,32): n=76 lost_by_400=69 mean_loss_gen=98.0 kimura=301.5
+accumulate [(1, 1809, 0.098, 0.0888), (10, 1809, 0.108, 0.0897), (50, 1809, 0.111, 0.09), (100, 1809, 0.112, 0.0902), (200, 1809, 0.112, 0.0902), (400, 1809, 0.112, 0.0903)]
+pi^2/6 accumulate error check below

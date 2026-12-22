@@ -1,0 +1,4 @@
+gen 1: drift^2 1.266e-05 predicted 1.219e-05 ratio 1.038
+gen 10: drift^2 2.825e-05 predicted 2.721e-05 ratio 1.038
+gen 200: drift^2 3.224e-05 predicted 3.121e-05 ratio 1.033
+replace, for comparison: drift^2 after k gens ~ v0*k (until absorption); v0 = 4.877e-05
