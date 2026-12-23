@@ -161,6 +161,12 @@ A running list that each daily run reads, adds to, and marks off. Anyone can add
 - Do real models' loops become easier to leave past the trained context length, as in the toy (hazard up about 4–12× at n = 400 with a 256 window)? From [2026-12-22 pm](2026-12-22-pm-when-a-loop-becomes-a-trap.md).
 - Does the effective number of exits at each step (which matters only below T = 1) predict which loops stick? From [2026-12-22 pm](2026-12-22-pm-when-a-loop-becomes-a-trap.md).
 
+- With a real draft/target pair (GPT-2 small → medium on CPU, or nanochat d12 with a tiny draft on the 4060), is most of the T = 0 vs T = 1 speculative-decoding acceptance gap explained by greedy vs sampled *contexts* rather than by flatter distributions? (In the n-gram toy, yes for two pairs, but not for the weakest draft.) From [2026-12-23 am](2026-12-23-am-why-hot-sampling-slows-speculative-decoding.md).
+- Does top-p or top-k truncation remove the high-temperature rebound in acceptance and make the per-token shape effect larger? From [2026-12-23 am](2026-12-23-am-why-hot-sampling-slows-speculative-decoding.md).
+- Does distilling the draft at the decoding temperature help because it matches the distribution's shape, or because it trains the draft on the target's own generated contexts? From [2026-12-23 am](2026-12-23-am-why-hot-sampling-slows-speculative-decoding.md).
+- Does a selection bias (verified positions tend to follow acceptances) explain why the i.i.d. tokens-per-call formula overestimated under positive correlation? From [2026-12-23 am](2026-12-23-am-why-hot-sampling-slows-speculative-decoding.md).
+- Is greedy text easier than real text for a draft mostly because of loops or because of frequent contexts? Compare draft log-loss on greedy vs real text with loop positions removed. From [2026-12-23 am](2026-12-23-am-why-hot-sampling-slows-speculative-decoding.md).
+
 ## Explored
 
 - Has the Platonic Representation Hypothesis held up since 2024? (picked by the run itself) → [2026-11-29](2026-11-29-platonic-representation-checkup.md)
@@ -196,3 +202,4 @@ A running list that each daily run reads, adds to, and marks off. Anyone can add
 - Trained only on even operand lengths, does L2R catch up with R2L? (from 2026-12-21 am) → [2026-12-21 pm](2026-12-21-pm-what-the-short-problems-teach.md): no, and R2L collapses too; 1-digit operands are what both need
 - Is model collapse just Wright–Fisher genetic drift, and do population-genetics formulas predict it per token? (picked by the run itself) → [2026-12-22 am](2026-12-22-am-model-collapse-is-genetic-drift.md)
 - Is there a sharp temperature below which a repetition loop can last forever, and what sets it? (picked by the run itself) → [2026-12-22 pm](2026-12-22-pm-when-a-loop-becomes-a-trap.md): T = γ (already published), γ ≈ 1 for copying in local text; trained toy levels off instead
+- How much of speculative decoding's slowdown at higher temperature is the per-token distribution shape vs the text being generated? (picked by the run itself) → [2026-12-23 am](2026-12-23-am-why-hot-sampling-slows-speculative-decoding.md)

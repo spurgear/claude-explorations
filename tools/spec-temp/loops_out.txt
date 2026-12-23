@@ -1,0 +1,3 @@
+draft 3, target 7, greedy: 0.51 of positions inside a repeat loop; top-1 agreement in loops 0.627, outside 0.559
+draft 2, target 5, greedy: 0.71 of positions inside a repeat loop; top-1 agreement in loops 0.637, outside 0.539
+draft 5, target 7, greedy: 0.51 of positions inside a repeat loop; top-1 agreement in loops 0.857, outside 0.858

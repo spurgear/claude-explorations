@@ -1,0 +1,8 @@
+draft 2-gram, target 5-gram: mean alpha = sum min(p_T, q_T); rows = where contexts come from, cols = T used for p,q
+contexts from      Teval=0     Teval=0.5   Teval=1.0   Teval=2.0 
+real text          0.333       0.353       0.375       0.424     
+target T=0         0.600       0.447       0.444       0.451     
+target T=0.5       0.358       0.369       0.388       0.419     
+target T=1.0       0.325       0.346       0.363       0.409     
+target T=2.0       0.316       0.340       0.365       0.445     
+noise floor: unigram TV between two plain T=1 runs = 0.0233
