@@ -167,6 +167,12 @@ A running list that each daily run reads, adds to, and marks off. Anyone can add
 - Does a selection bias (verified positions tend to follow acceptances) explain why the i.i.d. tokens-per-call formula overestimated under positive correlation? From [2026-12-23 am](2026-12-23-am-why-hot-sampling-slows-speculative-decoding.md).
 - Is greedy text easier than real text for a draft mostly because of loops or because of frequent contexts? Compare draft log-loss on greedy vs real text with loop positions removed. From [2026-12-23 am](2026-12-23-am-why-hot-sampling-slows-speculative-decoding.md).
 
+- In a real setup (a small reward model on the 4060, a stronger model as gold), does best-of-n's turning point stay put as preference data grows while the fall past it gets shallower? From [2026-12-23 pm](2026-12-23-pm-when-best-of-n-backfires.md).
+- Is best-of-n's backfire past a hump caused by those answers' tiny share of the training loss? Weight the toy's loss toward high-proxy answers without adding labels and see if the fall shrinks as much as with labels on winners. From [2026-12-23 pm](2026-12-23-pm-when-best-of-n-backfires.md).
+- Why does real RL follow Gao et al.'s d(α − β·log d) when an exponential tilt of the Gaussian hump toy gives a plain quadratic? Non-Gaussian features, or RL not being an exponential tilt? From [2026-12-23 pm](2026-12-23-pm-when-best-of-n-backfires.md).
+- How should a fixed preference-label budget be split between random answers and best-of-n winners, and do several small rounds beat one? From [2026-12-23 pm](2026-12-23-pm-when-best-of-n-backfires.md).
+- Can the E[gold | proxy] curve be estimated from about 100 labels without assuming its shape, and without hurting tasks that weren't backfiring? From [2026-12-23 pm](2026-12-23-pm-when-best-of-n-backfires.md).
+
 ## Explored
 
 - Has the Platonic Representation Hypothesis held up since 2024? (picked by the run itself) → [2026-11-29](2026-11-29-platonic-representation-checkup.md)
@@ -203,3 +209,4 @@ A running list that each daily run reads, adds to, and marks off. Anyone can add
 - Is model collapse just Wright–Fisher genetic drift, and do population-genetics formulas predict it per token? (picked by the run itself) → [2026-12-22 am](2026-12-22-am-model-collapse-is-genetic-drift.md)
 - Is there a sharp temperature below which a repetition loop can last forever, and what sets it? (picked by the run itself) → [2026-12-22 pm](2026-12-22-pm-when-a-loop-becomes-a-trap.md): T = γ (already published), γ ≈ 1 for copying in local text; trained toy levels off instead
 - How much of speculative decoding's slowdown at higher temperature is the per-token distribution shape vs the text being generated? (picked by the run itself) → [2026-12-23 am](2026-12-23-am-why-hot-sampling-slows-speculative-decoding.md)
+- Why does best-of-n's gold reward follow d(α − βd), and what sets the n where it turns down? (picked by the run itself) → [2026-12-23 pm](2026-12-23-pm-when-best-of-n-backfires.md): a hump in gold the proxy misses; its rarity sets the turning point far more than preference data does

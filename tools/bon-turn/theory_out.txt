@@ -1,0 +1,12 @@
+z*=1.5 rho=1 n*=12 (1/P(z>z*)=15) alpha=1.44 beta=0.59 rms=0.0028 | tilt: alpha=1.28 beta=0.60
+z*=1.5 rho=0.97 n*=13 (1/P(z>z*)=15) alpha=1.39 beta=0.55 rms=0.0027 | tilt: alpha=1.24 beta=0.57
+z*=1.5 rho=0.8 n*=25 (1/P(z>z*)=15) alpha=1.10 beta=0.37 rms=0.0018 | tilt: alpha=1.02 beta=0.39
+z*=2 rho=1 n*=33 (1/P(z>z*)=44) alpha=1.42 beta=0.45 rms=0.0022 | tilt: alpha=1.33 beta=0.47
+z*=2 rho=0.97 n*=38 (1/P(z>z*)=44) alpha=1.37 beta=0.42 rms=0.0020 | tilt: alpha=1.29 beta=0.44
+z*=2 rho=0.8 n*=114 (1/P(z>z*)=44) alpha=1.10 beta=0.28 rms=0.0014 | tilt: alpha=1.07 beta=0.30
+z*=2.5 rho=1 n*=114 (1/P(z>z*)=161) alpha=1.40 beta=0.36 rms=0.0017 | tilt: alpha=1.36 beta=0.38
+z*=2.5 rho=0.97 n*=139 (1/P(z>z*)=161) alpha=1.36 beta=0.34 rms=0.0016 | tilt: alpha=1.32 beta=0.36
+z*=2.5 rho=0.8 n*=752 (1/P(z>z*)=161) alpha=1.09 beta=0.23 rms=0.0011 | tilt: alpha=1.09 beta=0.25
+z*=3 rho=1 n*=505 (1/P(z>z*)=741) alpha=1.39 beta=0.30 rms=0.0014 | tilt: alpha=1.38 beta=0.32
+z*=3 rho=0.97 n*=681 (1/P(z>z*)=741) alpha=1.34 beta=0.28 rms=0.0013 | tilt: alpha=1.34 beta=0.31
+z*=3 rho=0.8 n*=7148 (1/P(z>z*)=741) alpha=1.09 beta=0.19 rms=0.0009 | tilt: alpha=1.10 beta=0.21
