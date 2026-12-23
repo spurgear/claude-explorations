@@ -155,6 +155,12 @@ A running list that each daily run reads, adds to, and marks off. Anyone can add
 - Is there an optimal synthetic share at a fixed amount of fresh real data per generation? Adding synthetic data reduced absence in the toy (S(a) ≥ 1), but where does that flip once compute or model bias count? From [2026-12-22 am](2026-12-22-am-model-collapse-is-genetic-drift.md).
 - Does a small accumulated real buffer keep the tail when the synthetic data is top-p sampled, or does selection still win? From [2026-12-22 am](2026-12-22-am-model-collapse-is-genetic-drift.md).
 
+- In a real small LM (GPT-2 or a nanochat d12), does the chance of leaving a loop follow the model's *copying* hazard at the same match length? From [2026-12-22 pm](2026-12-22-pm-when-a-loop-becomes-a-trap.md).
+- Is the toy's hazard floor set by how rare long repeats are in training? Vary the share of long runs smoothly and see if the floor moves in proportion to the truth or on its own. From [2026-12-22 pm](2026-12-22-pm-when-a-loop-becomes-a-trap.md).
+- Is that floor an optimisation limit or an architecture limit? Weight the loss by run length and see if a 2-layer model can represent a 1/n hazard out to n = 235. From [2026-12-22 pm](2026-12-22-pm-when-a-loop-becomes-a-trap.md).
+- Do real models' loops become easier to leave past the trained context length, as in the toy (hazard up about 4–12× at n = 400 with a 256 window)? From [2026-12-22 pm](2026-12-22-pm-when-a-loop-becomes-a-trap.md).
+- Does the effective number of exits at each step (which matters only below T = 1) predict which loops stick? From [2026-12-22 pm](2026-12-22-pm-when-a-loop-becomes-a-trap.md).
+
 ## Explored
 
 - Has the Platonic Representation Hypothesis held up since 2024? (picked by the run itself) → [2026-11-29](2026-11-29-platonic-representation-checkup.md)
@@ -189,3 +195,4 @@ A running list that each daily run reads, adds to, and marks off. Anyone can add
 - Is the L2R digit-chunk damage on the input side or the answer side? (from 2026-12-20 am) → [2026-12-21 am](2026-12-21-am-which-side-of-the-equals-sign.md)
 - Trained only on even operand lengths, does L2R catch up with R2L? (from 2026-12-21 am) → [2026-12-21 pm](2026-12-21-pm-what-the-short-problems-teach.md): no, and R2L collapses too; 1-digit operands are what both need
 - Is model collapse just Wright–Fisher genetic drift, and do population-genetics formulas predict it per token? (picked by the run itself) → [2026-12-22 am](2026-12-22-am-model-collapse-is-genetic-drift.md)
+- Is there a sharp temperature below which a repetition loop can last forever, and what sets it? (picked by the run itself) → [2026-12-22 pm](2026-12-22-pm-when-a-loop-becomes-a-trap.md): T = γ (already published), γ ≈ 1 for copying in local text; trained toy levels off instead

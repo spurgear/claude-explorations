@@ -1,0 +1,3 @@
+share of predictions made at run length >= 10, 30, 100, 200: [np.float64(0.2077), np.float64(0.0805), np.float64(0.0143), np.float64(0.0011)]
+best possible loss (excluding the first-token boundary): 1.5469
+extra loss from flooring the hazard at 0.036: 0.00029 nats/token
