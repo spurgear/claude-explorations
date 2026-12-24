@@ -1,0 +1,13 @@
+total 0.11458752272693133 share in top 100 contexts 0.41691006261689084
+share of distortion by letters already written in the current word (4 = 4 or more) {0: np.float64(0.065), 1: np.float64(0.081), 2: np.float64(0.369), 3: np.float64(0.211), 4: np.float64(0.274)}
+top fragments [('du', np.float64(0.067)), ('', np.float64(0.065)), ('so', np.float64(0.035)), ('ha', np.float64(0.031)), ('li', np.float64(0.019)), ('tho', np.float64(0.013)), ('ma', np.float64(0.013)), ('citi', np.float64(0.012)), ('ling', np.float64(0.012)), ('tiza', np.float64(0.011)), ('o', np.float64(0.011)), ('ntag', np.float64(0.011))]
+P(word starts with t) local 0.119 exact 0.094
+P(word starts with th) local 0.083 exact 0.059
+P(word starts with h) local 0.060 exact 0.043
+P(word starts with w) local 0.056 exact 0.063
+P(word starts with b) local 0.045 exact 0.036
+P(word starts with s) local 0.060 exact 0.061
+P(word starts with m) local 0.051 exact 0.045
+after th: allowed mass under local 0.4638797310300651
+local next after th: [('a', np.float64(0.338)), ('i', np.float64(0.25)), ('o', np.float64(0.216)), ('y', np.float64(0.132)), ('r', np.float64(0.037))]
+exact next after th: [('a', np.float64(0.36)), ('i', np.float64(0.261)), ('o', np.float64(0.225)), ('y', np.float64(0.103)), ('u', np.float64(0.026))]

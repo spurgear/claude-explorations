@@ -1,0 +1,30 @@
+exact          cost 1.280 nats/char, real words 0.900 (se 0.001)
+lookahead 0    cost 1.421 nats/char, real words 0.799 (se 0.002)
+lookahead 1    cost 1.350 nats/char, real words 0.857 (se 0.001)
+lookahead 2    cost 1.316 nats/char, real words 0.886 (se 0.001)
+lookahead 4    cost 1.292 nats/char, real words 0.904 (se 0.001)
+lookahead 8    cost 1.279 nats/char, real words 0.901 (se 0.001)
+SMC N=4        cost 1.295 nats/char, real words 0.890 (se 0.002)
+SMC N=16       cost 1.284 nats/char, real words 0.901 (se 0.002)
+SMC N=64       cost 1.282 nats/char, real words 0.900 (se 0.003)
+SMC N=256      cost 1.281 nats/char, real words 0.893 (se 0.005)
+no ban         cost 1.302 nats/char, real words 0.866 (se 0.001)
+0
+    to hid. julius any objuration an i bonation i bloody. why shall fantagust. if him why. thost not draging. do tragic with
+    had northy brough. gracious down it this lay my lord ii. this cours do thing to think of vows that girl. giving richard 
+    am. pomp of thousan as a lack. plots not to ruin oncil. but mortal bloody shall him by provost. having. now i though wil
+    thus good of that a brinish timoning how shall. sir. this my throughts. bids that ons what that doth his is royal prompt
+2
+    you madam land.in stop of my mans grandful to my shall.housand young. for that do you not in you provost. but away this 
+    ruing city. if you pity whos how. by a training. say a villain. unload. glory. i this impossing. that talk. alliant to s
+    but two hold. would not suburbs to odds brant your him. nay. proof thy man. i will plack of you that long my against a w
+    us to go. hadst thou ratclifford of got. my long a prodignior twas. not through us. i do burn hours. smoking shall. that
+exact
+    passd iv. not my brought thou find our laid lord. catchd to soon of thats son. this lowly burnt lawfully thou. bags our 
+    ground. and him not down. grumio. as you know long armony. sight. by that from right torm hath chard. i confliction our 
+    abhorson strous i short that ill to your is is custom. whilst of york. away. bucking any of stood look. again of york. i
+    and so born him to my kingham alour. king stay to him not. paulina most is you. clown. hard most discorns. but though i 
+
+real	0m26.646s
+user	0m21.940s
+sys	0m4.474s

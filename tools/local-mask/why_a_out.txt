@@ -1,0 +1,14 @@
+letters used 23 log-log corr of distortion with frequency 0.912, with foreshadowing 0.948
+rank corr 0.888 0.943
+e freq 0.0917 foreshadow 0.07991 KL 0.06322 KL/freq 0.69
+h freq 0.0496 foreshadow 0.06300 KL 0.03411 KL/freq 0.69
+u freq 0.0273 foreshadow 0.03073 KL 0.03042 KL/freq 1.11
+t freq 0.0669 foreshadow 0.05405 KL 0.02712 KL/freq 0.41
+n freq 0.0485 foreshadow 0.05202 KL 0.02694 KL/freq 0.56
+r freq 0.0489 foreshadow 0.04381 KL 0.02365 KL/freq 0.48
+o freq 0.0647 foreshadow 0.05047 KL 0.01934 KL/freq 0.30
+d freq 0.0307 foreshadow 0.02828 KL 0.01571 KL/freq 0.51
+s freq 0.0492 foreshadow 0.03454 KL 0.01538 KL/freq 0.31
+a freq 0.0568 foreshadow 0.03795 KL 0.01291 KL/freq 0.23
+i freq 0.0517 foreshadow 0.03589 KL 0.01087 KL/freq 0.21
+l freq 0.0341 foreshadow 0.03361 KL 0.01061 KL/freq 0.31

@@ -173,6 +173,12 @@ A running list that each daily run reads, adds to, and marks off. Anyone can add
 - How should a fixed preference-label budget be split between random answers and best-of-n winners, and do several small rounds beat one? From [2026-12-23 pm](2026-12-23-pm-when-best-of-n-backfires.md).
 - Can the E[gold | proxy] curve be estimated from about 100 labels without assuming its shape, and without hurting tasks that weren't backfiring? From [2026-12-23 pm](2026-12-23-pm-when-best-of-n-backfires.md).
 
+- In a real small LM (GPT-2 or a nanochat d12), how does the probability mass left after masking behave when a common word is banned, and does the distortion grow steadily with length? From [2026-12-24 am](2026-12-24-am-secret-santa-and-token-masking.md).
+- Does telling a model the rule in its prompt remove most of the distortion from token masking, by keeping the allowed mass near 1? From [2026-12-24 am](2026-12-24-am-secret-santa-and-token-masking.md).
+- Does a stronger real LM get distorted more by the same mask, as sharper n-grams did in the toy, or does planning reverse that? From [2026-12-24 am](2026-12-24-am-secret-santa-and-token-masking.md).
+- For JSON-type grammars, are the tight spots at a few structural points (bounded distortion, like Secret Santa) or throughout (growing, like a banned letter)? From [2026-12-24 am](2026-12-24-am-secret-santa-and-token-masking.md).
+- How does the number of SMC copies needed to correct masking scale with length: does a fixed N keep working at 1,000+ characters? From [2026-12-24 am](2026-12-24-am-secret-santa-and-token-masking.md).
+
 ## Explored
 
 - Has the Platonic Representation Hypothesis held up since 2024? (picked by the run itself) → [2026-11-29](2026-11-29-platonic-representation-checkup.md)
@@ -210,3 +216,4 @@ A running list that each daily run reads, adds to, and marks off. Anyone can add
 - Is there a sharp temperature below which a repetition loop can last forever, and what sets it? (picked by the run itself) → [2026-12-22 pm](2026-12-22-pm-when-a-loop-becomes-a-trap.md): T = γ (already published), γ ≈ 1 for copying in local text; trained toy levels off instead
 - How much of speculative decoding's slowdown at higher temperature is the per-token distribution shape vs the text being generated? (picked by the run itself) → [2026-12-23 am](2026-12-23-am-why-hot-sampling-slows-speculative-decoding.md)
 - Why does best-of-n's gold reward follow d(α − βd), and what sets the n where it turns down? (picked by the run itself) → [2026-12-23 pm](2026-12-23-pm-when-best-of-n-backfires.md): a hump in gold the proxy misses; its rarity sets the turning point far more than preference data does
+- Why is a Secret Santa drawn name by name unfair, and how much does the same one-step-at-a-time rule distort constrained LLM decoding? (picked by the run itself) → [2026-12-24 am](2026-12-24-am-secret-santa-and-token-masking.md): known flaw; bounded and fading for Santa, growing with length for a banned letter, and mostly fixed by a 2–4 character look-ahead or 4–16 SMC copies
