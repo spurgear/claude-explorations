@@ -1,0 +1,6 @@
+sigma 1 blur 0: flanks of one arm +0.047, of two arms -0.020, diff +0.067 +- 0.009
+sigma 1 blur 3: flanks of one arm +0.039, of two arms -0.063, diff +0.101 +- 0.016
+sigma 3 blur 0: flanks of one arm +0.028, of two arms -0.013, diff +0.041 +- 0.009
+sigma 3 blur 3: flanks of one arm +0.032, of two arms -0.038, diff +0.070 +- 0.021
+sigma 10 blur 0: flanks of one arm +0.018, of two arms -0.012, diff +0.030 +- 0.007
+sigma 10 blur 3: flanks of one arm +0.107, of two arms -0.017, diff +0.123 +- 0.022

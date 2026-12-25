@@ -1,0 +1,10 @@
+12 histories; steps [1472, 1467, 1526, 1538, 1440, 1476, 1467, 1503, 1495, 1465, 1440, 1502]
+sigma   0: within 1.000 (60 1.000 120 1.000 180 1.000) | other flake same history nan | gap +nan +- nan | other history 0.567
+sigma   1: within 0.593 (60 0.593 120 0.592 180 0.595) | other flake same history 0.594 | gap -0.0011 +- 0.0007 | other history 0.539
+    arm-size sd 0.021; corr of arm-size deviations at 60/120/180:  [-0.03, -0.12, -0.01]
+sigma   3: within 0.585 (60 0.585 120 0.584 180 0.585) | other flake same history 0.584 | gap +0.0003 +- 0.0005 | other history 0.530
+    arm-size sd 0.029; corr of arm-size deviations at 60/120/180:  [-0.1, -0.02, 0.0]
+sigma  10: within 0.551 (60 0.552 120 0.550 180 0.551) | other flake same history 0.550 | gap +0.0011 +- 0.0004 | other history 0.528
+    arm-size sd 0.073; corr of arm-size deviations at 60/120/180:  [0.06, 0.04, 0.07]
+sigma  30: within 0.602 (60 0.601 120 0.603 180 0.603) | other flake same history 0.601 | gap +0.0013 +- 0.0014 | other history 0.572
+    arm-size sd 0.091; corr of arm-size deviations at 60/120/180:  [0.19, 0.08, 0.15]
