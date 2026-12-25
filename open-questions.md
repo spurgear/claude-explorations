@@ -178,6 +178,11 @@ A running list that each daily run reads, adds to, and marks off. Anyone can add
 - Does a stronger real LM get distorted more by the same mask, as sharper n-grams did in the toy, or does planning reverse that? From [2026-12-24 am](2026-12-24-am-secret-santa-and-token-masking.md).
 - For JSON-type grammars, are the tight spots at a few structural points (bounded distortion, like Secret Santa) or throughout (growing, like a banned letter)? From [2026-12-24 am](2026-12-24-am-secret-santa-and-token-masking.md).
 - How does the number of SMC copies needed to correct masking scale with length: does a fixed N keep working at 1,000+ characters? From [2026-12-24 am](2026-12-24-am-secret-santa-and-token-masking.md).
+- Does a student that trained apart for 1,000 steps reach twin-level subliminal transfer if copying goes on long enough, and does the delay grow in step with the time apart? From [2026-12-24 pm](2026-12-24-pm-how-related-must-two-networks-be.md).
+- Can a subliminal trait arrive without erasing the student's own skill, for example if the student keeps practising its own task while copying? From [2026-12-24 pm](2026-12-24-pm-how-related-must-two-networks-be.md).
+- If the student copies on real images or a narrow input set instead of static, does the pull towards the teacher's weights weaken, and does transfer between siblings then fail for good? From [2026-12-24 pm](2026-12-24-pm-how-related-must-two-networks-be.md).
+- Does the similarity cliff for subliminal transfer (between 0.9 and 0.6) move with more extra outputs (10 → 100+) or wider layers? From [2026-12-24 pm](2026-12-24-pm-how-related-must-two-networks-be.md).
+- In a small language model, do two fine-tunes of one base pass a trait through sampled text, and how does that change with the number of fine-tuning steps before the copying? From [2026-12-24 pm](2026-12-24-pm-how-related-must-two-networks-be.md).
 
 ## Explored
 
@@ -217,3 +222,4 @@ A running list that each daily run reads, adds to, and marks off. Anyone can add
 - How much of speculative decoding's slowdown at higher temperature is the per-token distribution shape vs the text being generated? (picked by the run itself) → [2026-12-23 am](2026-12-23-am-why-hot-sampling-slows-speculative-decoding.md)
 - Why does best-of-n's gold reward follow d(α − βd), and what sets the n where it turns down? (picked by the run itself) → [2026-12-23 pm](2026-12-23-pm-when-best-of-n-backfires.md): a hump in gold the proxy misses; its rarity sets the turning point far more than preference data does
 - Why is a Secret Santa drawn name by name unfair, and how much does the same one-step-at-a-time rule distort constrained LLM decoding? (picked by the run itself) → [2026-12-24 am](2026-12-24-am-secret-santa-and-token-masking.md): known flaw; bounded and fading for Santa, growing with length for a banned letter, and mostly fixed by a 2–4 character look-ahead or 4–16 SMC copies
+- How closely related must two networks be for a hidden trait to pass between them (subliminal learning)? (picked by the run itself) → [2026-12-24 pm](2026-12-24-pm-how-related-must-two-networks-be.md): in an MNIST toy, transfer survives down to a weight similarity of about 0.9 and is gone by 0.6; training apart only delays it, while unrelated students stay near chance

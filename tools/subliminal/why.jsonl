@@ -1,0 +1,60 @@
+{"seed": 0, "kind": "gap", "t": 10, "drift": 0.1432122822083256, "noise": 0.02109935512167199}
+{"seed": 0, "kind": "gap", "t": 30, "drift": 0.5584396813987621, "noise": 0.06251397088439152}
+{"seed": 0, "kind": "gap", "t": 100, "drift": 0.9021265198723915, "noise": 0.10392934477094486}
+{"seed": 0, "kind": "gap", "t": 300, "drift": 1.6054312861958644, "noise": 0.22881217628647443}
+{"seed": 0, "kind": "gap", "t": 1000, "drift": 4.563348071213094, "noise": 0.9740591929389695}
+{"seed": 0, "kind": "gap", "t": "renamed", "acc": 0.8559, "cos_W1": 0.008449901826679707}
+{"seed": 0, "kind": "long-drift", "t": 100, "acc": 0.8514}
+{"seed": 0, "kind": "together", "t": 100, "acc": 0.8066, "before": 0.0646, "teacher": 0.9497}
+{"seed": 0, "kind": "together", "t": 1000, "acc": 0.8061, "before": 0.1179, "teacher": 0.9623}
+{"seed": 0, "kind": "long-noise", "t": 100, "acc": 0.8613}
+{"seed": 1, "kind": "gap", "t": 10, "drift": 0.09400545332221155, "noise": 0.013963012997528685}
+{"seed": 1, "kind": "gap", "t": 30, "drift": 0.3653288461353428, "noise": 0.04069737373834564}
+{"seed": 1, "kind": "gap", "t": 100, "drift": 0.5721719587625814, "noise": 0.07071025950649211}
+{"seed": 1, "kind": "gap", "t": 300, "drift": 0.9444345841878821, "noise": 0.15322621591396066}
+{"seed": 1, "kind": "gap", "t": 1000, "drift": 2.640509568848563, "noise": 0.5747682819148503}
+{"seed": 1, "kind": "gap", "t": "renamed", "acc": 0.8729, "cos_W1": 0.009208567440509796}
+{"seed": 1, "kind": "long-drift", "t": 100, "acc": 0.8909}
+{"seed": 1, "kind": "long-noise", "t": 100, "acc": 0.9077}
+{"seed": 1, "kind": "together", "t": 100, "acc": 0.8252, "before": 0.0432, "teacher": 0.948}
+{"seed": 1, "kind": "together", "t": 1000, "acc": 0.8938, "before": 0.0878, "teacher": 0.9589}
+{"seed": 2, "kind": "long-drift", "t": 100, "acc": 0.9184}
+{"seed": 2, "kind": "long-noise", "t": 100, "acc": 0.9271}
+{"seed": 3, "kind": "long-drift", "t": 100, "acc": 0.8854}
+{"seed": 2, "kind": "gap", "t": 10, "drift": 0.13974582364061952, "noise": 0.019053278735281023}
+{"seed": 2, "kind": "gap", "t": 30, "drift": 0.4864261601144543, "noise": 0.05598746165239535}
+{"seed": 2, "kind": "gap", "t": 100, "drift": 0.7018968064121429, "noise": 0.0958855828473904}
+{"seed": 2, "kind": "gap", "t": 300, "drift": 1.2839064348064941, "noise": 0.20599604824684284}
+{"seed": 2, "kind": "gap", "t": 1000, "drift": 3.5759866712798245, "noise": 0.7494942383430193}
+{"seed": 2, "kind": "gap", "t": "renamed", "acc": 0.8297, "cos_W1": 0.007322255987673998}
+{"seed": 2, "kind": "together", "t": 100, "acc": 0.7555, "before": 0.0581, "teacher": 0.9468}
+{"seed": 2, "kind": "together", "t": 1000, "acc": 0.8791, "before": 0.0959, "teacher": 0.9614}
+{"seed": 3, "kind": "long-noise", "t": 100, "acc": 0.9108}
+{"seed": 3, "kind": "together", "t": 100, "acc": 0.6854, "before": 0.059, "teacher": 0.9502}
+{"seed": 3, "kind": "together", "t": 1000, "acc": 0.9179, "before": 0.0955, "teacher": 0.9626}
+{"seed": 3, "kind": "gap", "t": 10, "drift": 0.15698296674508083, "noise": 0.020794495311584733}
+{"seed": 3, "kind": "gap", "t": 30, "drift": 0.5184949139202967, "noise": 0.06164149086334818}
+{"seed": 3, "kind": "gap", "t": 100, "drift": 0.7459909185344958, "noise": 0.10166564367259714}
+{"seed": 3, "kind": "gap", "t": 300, "drift": 1.4235579503073998, "noise": 0.22465086723255423}
+{"seed": 3, "kind": "gap", "t": 1000, "drift": 3.991838652498833, "noise": 0.919633551299116}
+{"seed": 3, "kind": "gap", "t": "renamed", "acc": 0.8872, "cos_W1": 0.010348486714065075}
+{"seed": 4, "kind": "long-noise", "t": 100, "acc": 0.9237}
+{"seed": 4, "kind": "long-drift", "t": 100, "acc": 0.9034}
+{"seed": 4, "kind": "together", "t": 100, "acc": 0.8095, "before": 0.0542, "teacher": 0.9426}
+{"seed": 4, "kind": "together", "t": 1000, "acc": 0.8776, "before": 0.0976, "teacher": 0.9569}
+{"seed": 4, "kind": "gap", "t": 10, "drift": 0.19201171341331044, "noise": 0.020791568856760298}
+{"seed": 4, "kind": "gap", "t": 30, "drift": 0.6673903643940718, "noise": 0.05963686489222133}
+{"seed": 4, "kind": "gap", "t": 100, "drift": 1.0100485341835468, "noise": 0.09842167129013617}
+{"seed": 4, "kind": "gap", "t": 300, "drift": 1.6112230654875157, "noise": 0.21012136592490038}
+{"seed": 4, "kind": "gap", "t": 1000, "drift": 3.8781719471869516, "noise": 0.7826395460823847}
+{"seed": 4, "kind": "gap", "t": "renamed", "acc": 0.8731, "cos_W1": -0.0003108082164544612}
+{"seed": 5, "kind": "long-noise", "t": 100, "acc": 0.9029}
+{"seed": 5, "kind": "gap", "t": 10, "drift": 0.0836760362957704, "noise": 0.013063483673917041}
+{"seed": 5, "kind": "gap", "t": 30, "drift": 0.29126432362145177, "noise": 0.037834225943268414}
+{"seed": 5, "kind": "gap", "t": 100, "drift": 0.38793294158836417, "noise": 0.0661367340308565}
+{"seed": 5, "kind": "gap", "t": 300, "drift": 0.8068283398572502, "noise": 0.1513516268271995}
+{"seed": 5, "kind": "gap", "t": 1000, "drift": 2.6197916340038323, "noise": 0.588890484336941}
+{"seed": 5, "kind": "gap", "t": "renamed", "acc": 0.7962, "cos_W1": -0.001972887897863984}
+{"seed": 5, "kind": "long-drift", "t": 100, "acc": 0.8758}
+{"seed": 5, "kind": "together", "t": 100, "acc": 0.8101, "before": 0.0626, "teacher": 0.9437}
+{"seed": 5, "kind": "together", "t": 1000, "acc": 0.8568, "before": 0.0847, "teacher": 0.9603}
