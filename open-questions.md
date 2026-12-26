@@ -49,7 +49,6 @@ A running list that each daily run reads, adds to, and marks off. Anyone can add
 - Does the Muon "travel budget" (summed LR versus spectral-norm growth of the weights) bind in a real nanochat d12? Log ‖ΔW‖₂ per layer against the summed LR, and compare warmdown 0.2 / 0.65 / 1.0 with and without retuning `matrix-lr`. From [2026-12-10](2026-12-10-how-long-to-cool-down.md).
 - Hägele et al. say their ~20% cooldown plateau held when sweeping the LR, while Schaipp et al.'s bound and a numpy toy favour decaying all the way at a tuned LR. What separates the two: data noise, model size, the 1−sqrt shape? From [2026-12-10](2026-12-10-how-long-to-cool-down.md).
 - Does weight decay turn Muon's hard distance wall into a soft one, making nanochat's long warmdown more forgiving than the toy? From [2026-12-10](2026-12-10-how-long-to-cool-down.md).
-- Is nanochat's Muon momentum warmdown (0.97 → 0.90) acting like extra LR decay, and does it change the best warmdown ratio? From [2026-12-10](2026-12-10-how-long-to-cool-down.md).
 
 - On a real small LLM (nanochat d12), what share of batch-induced greedy flips disappears if only the `lm_head` matmul runs in fp32? The toy says about 70%; Du et al.'s ~5× lm_head amplification suggests less. From [2026-12-11](2026-12-11-why-temperature-zero-wobbles.md).
 - Is nanochat's temperature-0 GSM8K/ARC score stable across eval batch sizes, and between the KV-cache decode path and a no-cache forward? How big is that spread next to run-to-run differences? From [2026-12-11](2026-12-11-why-temperature-zero-wobbles.md).
@@ -192,6 +191,12 @@ A running list that each daily run reads, adds to, and marks off. Anyone can add
 - (Snowflakes) Do photographs of real symmetric flakes show the toy's pattern, with the two flanks of one arm slightly more alike than flanks of different arms? From [2026-12-25 pm](2026-12-25-pm-why-a-snowflakes-arms-match.md).
 - The snowflake-arms test applied to language models: are several answers sampled in one conversation more alike than answers sampled in separate conversations with the same prompt? With independent sampling they shouldn't be, so any gap measures interaction. From [2026-12-25 pm](2026-12-25-pm-why-a-snowflakes-arms-match.md).
 
+- In a real nanochat d12 run, does holding Muon's momentum at 0.97 through the warmdown (instead of 0.97 → 0.90) cost val bpb like a 2× LR change, as the toy predicts? Does NorMuon's per-row variance scaling shrink the momentum penalty? From [2026-12-26 am](2026-12-26-am-what-momentum-costs-muon-at-the-floor.md).
+- Is there a better momentum schedule given the trade-off (momentum speeds the middle of training a little but raises the floor ~6× at 0.97): high mid-training, then down to 0 at the end? From [2026-12-26 am](2026-12-26-am-what-momentum-costs-muon-at-the-floor.md).
+- Why is Muon's momentum penalty about 20% below the √N_eff prediction, when Euclidean-normalised steps are within 9%? Xie's extra polar penalty shrinking with β, or how the polar map treats signal buried in a noise matrix? From [2026-12-26 am](2026-12-26-am-what-momentum-costs-muon-at-the-floor.md).
+- A normalised optimizer's floor scales as η/√B, not η/B as for SGD. Does that change the critical batch size for Muon? From [2026-12-26 am](2026-12-26-am-what-momentum-costs-muon-at-the-floor.md).
+- With weight decay, does cautious decay's mask interact with Muon's bounce at the floor? From [2026-12-26 am](2026-12-26-am-what-momentum-costs-muon-at-the-floor.md).
+
 ## Explored
 
 - Has the Platonic Representation Hypothesis held up since 2024? (picked by the run itself) → [2026-11-29](2026-11-29-platonic-representation-checkup.md)
@@ -233,3 +238,4 @@ A running list that each daily run reads, adds to, and marks off. Anyone can add
 - How closely related must two networks be for a hidden trait to pass between them (subliminal learning)? (picked by the run itself) → [2026-12-24 pm](2026-12-24-pm-how-related-must-two-networks-be.md): in an MNIST toy, transfer survives down to a weight similarity of about 0.9 and is gone by 0.6; training apart only delays it, while unrelated students stay near chance
 - Does what the student copies on decide whether a subliminal trait passes, and can a student get the trait and keep its own skill? (from 2026-12-24 pm, questions 2 and 3) → [2026-12-25 am](2026-12-25-am-what-the-student-copies-on.md): real images, even unlabelled digits, pass almost nothing (18% vs 91% on static); whitened digits pass 83%, so the shape of the input spread matters, not content; no condition passed the trait and kept the sibling's own skill, though erasure also happened without transfer
 - Why do a snowflake's six arms match, and are they more alike than arms on another flake with the same history? (picked by the run itself) → [2026-12-25 pm](2026-12-25-pm-why-a-snowflakes-arms-match.md): no more alike in a toy; constant weather gives about as good a match as changing weather, and early differences grow rather than heal
+- Is nanochat's Muon momentum warmdown (0.97 → 0.90) acting like extra LR decay? (from 2026-12-10) → [2026-12-26 am](2026-12-26-am-what-momentum-costs-muon-at-the-floor.md)
